@@ -25,6 +25,8 @@
 * Requires definition of permanent views
 * Map/reduce API
 * No sorting
+* No validation
+* No permissions
 
 ### Redis
 
