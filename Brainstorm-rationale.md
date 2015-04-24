@@ -1,0 +1,98 @@
+# Landscape
+
+## Technologies
+
+### Kinto
+
+* PostgreSQL / Redis / [...]
+* Transactions
+* Sync API (Offline first)
+* pagination
+* pluggable auth
+* private data per user
+* sorting/filtering on arbitrary field
+* *schema validation through simple front Cliquet app*
+
+*future*
+
+* single record sharing
+* pub/sub for notifications
+* attachments/files API
+* schema validation rules via API
+
+### CouchDB
+
+* Requires definition of permanent views
+* Map/reduce API
+* No sorting
+
+### Redis
+
+* No sorting/filtering on arbitrary field
+
+### ElasticSearch
+
+* Poor data integrity
+
+### Cozy data system
+
+* CouchDB
+* Permissions via tokens
+* File attachments
+* No sorting/filtering on arbitrary fields
+
+https://github.com/cozy/cozy-data-system/wiki/Api
+
+### Firefox Sync
+
+* MySQL
+* No sorting/filtering on arbitrary fields
+
+### RemoteStorage
+
+* https://remotestorage.io/get/
+
+### PouchDB
+
+* Replication metaphor
+* 1 user = 1 couchdb
+
+### Hoodie
+
+* CouchdBD + node
+* Offline first
+
+### Deployd
+
+* Dashboard
+* Turn key solution JS
+* MongoDB
+* https://github.com/deployd/deployd
+
+### Loopbackush
+
+* Node dev API
+* http://loopback.io
+* c.f. ritch from deployd at StrongLoop
+ush
+## Products
+
+### Firebase
+
+* **5 min** tutorial.
+* https://www.firebase.com/how-it-works.html
+
+### Parse
+
+* Dashboard
+* React app
+* https://parse.com
+
+### Kinvey, Backendless ...
+
+## Design
+
+### Field names
+
+* ``_id``: CouchDb (Cozy), Mongo, ElasticSearch, Eve, PouchDB;
+* ``id``: Kinto :(
