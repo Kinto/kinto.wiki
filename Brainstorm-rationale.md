@@ -63,6 +63,9 @@ https://github.com/cozy/cozy-data-system/wiki/Api
 
 * CouchdBD + node
 * Offline first
+* One app = one deployment (?)
+* https://github.com/hoodiehq/my-first-hoodie/blob/master/deployment.md
+* http://hood.ie/intro/#get-started
 
 ### Deployd
 
