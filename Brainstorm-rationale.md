@@ -12,7 +12,7 @@
 * private data per user
 * sorting/filtering on arbitrary field
 * *schema validation through simple front Cliquet app*
-* plugin system via Pyramid
+* plugin system via Pyramid/Cliquet
 
 *future*
 
