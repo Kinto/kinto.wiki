@@ -2,7 +2,7 @@ This is a rough roadmap for the future of Kinto. At the end of each item, you ca
 
 Ordered by importance:
 
-**3.0**
+**#1**
 - have a unique home for the ecosystem `kinto` `community`
 - fix compatibility with kinto (pagination + batch limit) `kinto.js` `kinto`
 - Add default user buckets `kinto`
@@ -10,7 +10,7 @@ Ordered by importance:
 - tag a version 1.0 `kinto.py` `payments`
 - permissions on records + GET collection `cliquet` `payments`
 
-**4.0**
+**#2**
 - create a cliquet backend for sync `cliquet` `sync`
 - improve documentation and tutorials `kinto` `cliquet` `community`
 - write demonstration applications (kept for firefox os) `kinto` `community`
