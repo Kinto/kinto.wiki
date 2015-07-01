@@ -1,17 +1,17 @@
-This is a rough roadmap for the future of Kinto:
+This is a rough roadmap for the future of Kinto. At the end of each item, you can fin which project it's attached to, and which use-case it's serving.
 
 Ordered by importance:
 
-- have an unique home for the ecosystem `community`
-- fix compatibility with kinto (pagination + batch limit) ``cliquetis``
-- default bucket ``kinto``
+- have an unique home for the ecosystem `kinto` `community`
+- fix compatibility with kinto (pagination + batch limit) `kinto.js` `kinto`
+- Add default user buckets `kinto`
 - implicit creation of collections `kinto`
-- tag a version 1.0 ``kinto-client`` ``payments``
-- permissions on records + GET collection ``cliquet`` ``payments``
-- create a cliquet backend for sync ``cliquet`` ``sync`` 
-- improve documentation and tutorials ``kinto`` ``cliquet`` ``community``
+- tag a version 1.0 `kinto.py` `payments`
+- permissions on records + GET collection `cliquet` `payments`
+- create a cliquet backend for sync `cliquet` `sync`
+- improve documentation and tutorials `kinto` `cliquet` `community`
 - write demonstration applications (kept for firefox os) `kinto` `community`
-- handle conflict/validation errors (on uniqueness for batch) ``cliquetis``
+- handle conflict/validation errors (on uniqueness for batch) `kinto.js`
 
 Not prioritized:
 
