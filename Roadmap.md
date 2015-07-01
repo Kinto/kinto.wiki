@@ -7,7 +7,7 @@ Ordered by importance:
 - fix compatibility with kinto (pagination + batch limit) `kinto.js` `kinto`
 - Add default user buckets `kinto`
 - implicit creation of collections `kinto`
-- tag a version 1.0 `kinto.py` `payments`
+- Have a python client `kinto.py` `payments`
 - permissions on records + GET collection `cliquet` `payments`
 
 **#2**
