@@ -3,11 +3,12 @@ This is a rough roadmap for the future of Kinto. At the end of each item, you ca
 Ordered by importance:
 
 **#1**
-- implicit creation of collections `kinto`
-- fix compatibility with kinto (pagination + batch limit) `kinto.js` `kinto`
+- implicit creation of collections in personal buckets `kinto`
+- fix compatibility with kinto `kinto.js` `kinto`
 - Add default user buckets `kinto`
 
 **#2**
+- Add pagination + batch limit on the client + server `kinto` `kinto.js`
 - have a unique home for the ecosystem `kinto` `community`
 - Have a python client `kinto.py` `payments`
 - permissions on records + GET collection `cliquet` `payments`
