@@ -9,6 +9,7 @@ Ordered by importance:
 - ~~Add default user buckets `kinto`~~
 
 **#2**
+- Document how to map from an email to a FxA id `kinto`
 - Add pagination + batch limit on the client + server `kinto` `kinto.js`
 - have a unique home for the ecosystem `kinto` `community`
 - Have a python client `kinto.py` `payments`
@@ -16,6 +17,7 @@ Ordered by importance:
 
 **#3**
 - create a cliquet backend for sync `cliquet` `sync`
+- Use OAuth2 scopes for permissions `kinto`
 - improve documentation and tutorials `kinto` `cliquet` `community`
 - write demonstration applications (kept for firefox os) `kinto` `community`
 - handle conflict/validation errors (on uniqueness for batch) `kinto.js`
