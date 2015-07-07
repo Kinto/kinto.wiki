@@ -2,11 +2,11 @@ This is a rough roadmap for the future of Kinto. At the end of each item, you ca
 
 Ordered by importance:
 
-**#1**
-- rename cliquetis to kinto.js `kinto.js`
-- implicit creation of collections in personal buckets `kinto`
-- fix compatibility with kinto `kinto.js` `kinto`
-- Add default user buckets `kinto`
+**#1** **✓**
+- ~~Rename cliquetis to kinto.js `kinto.js`~~
+- ~~Implicit creation of collections in personal buckets `kinto`~~
+- ~~fix compatibility with kinto `kinto.js` `kinto`~~
+- ~~Add default user buckets `kinto`~~
 
 **#2**
 - Add pagination + batch limit on the client + server `kinto` `kinto.js`
