@@ -25,9 +25,9 @@ Ordered by importance:
 
 ## Not prioritized:
 
-- web crypto ``cliquetis``
-- handle concurrency locally ``cliquetis``
-- handle permissions in cliquetis ``cliquetis``
+- web crypto ``kinto.js``
+- handle concurrency locally ``kinto.js``
+- handle permissions in kinto.js ``kinto.js``
 - add schema validation ``kinto``
 - events / hooks (full text search on search, instant-search) ``kinto`` ``sync`` ``search`` `browser.html`
 - proxy search on indexed content ``cliquet`` ``plugin?``
