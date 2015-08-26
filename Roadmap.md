@@ -9,7 +9,7 @@ Ordered by importance:
 - ~~Add default user buckets `kinto`~~
 
 ## #2
-- Add service to service authentication `kinto` `kinto.py`
+- ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
 - Document how to map from an email to a FxA id `kinto`
 - Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`
 - have a unique home for the ecosystem `kinto` `community`
