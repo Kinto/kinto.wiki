@@ -8,28 +8,35 @@ Ordered by importance:
 - ~~fix compatibility with kinto `kinto.js` `kinto`~~
 - ~~Add default user buckets `kinto`~~
 
-## #2
+## #2 **✓**
 - ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
 - ~~Have a python client `kinto.py` `payments`~~
-- Document how to map from an email to a FxA id `kinto`
-- Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`
-- have a unique home for the ecosystem `kinto` `community`
-- permissions on records + GET collection `cliquet` `payments`
+- ~~create a cliquet backend for sync `cliquet` `sync`~~
+- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
+- ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
+- ~~Add a crypto layer in `kinto.js`~~
 
 ## #3
-- ~~create a cliquet backend for sync `cliquet` `sync`~~
-- Use OAuth2 scopes for permissions `kinto`
 - ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
-- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
-- handle conflict/validation errors (on uniqueness for batch) `kinto.js`
+- Add schema validation ``kinto``
+- Permissions on records + GET collection `cliquet` `payments`
+- Allow storing data on collections `go faster` `kinto`
+- Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`
+
+## #4
+
+- Document how to map from an email to a FxA id `kinto`
+- Support service discovery ``kinto``
+- Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`
+- have a unique home for the ecosystem `kinto` `community`
+
 
 ## Not prioritized:
 
-- web crypto ``kinto.js``
+- Use OAuth2 scopes for permissions `kinto`
 - handle concurrency locally ``kinto.js``
 - handle permissions in kinto.js ``kinto.js``
-- add schema validation ``kinto``
-- events / hooks (full text search on search, instant-search) ``kinto`` ``sync`` ``search`` `browser.html`
+
 - proxy search on indexed content ``cliquet`` ``plugin?``
 - kinto web admin console ``kwac``
 - kinto-cli `payments`
