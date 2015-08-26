@@ -11,17 +11,16 @@ Ordered by importance:
 ## #2
 - ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
 - ~~Have a python client `kinto.py` `payments`~~
-- ~~Rework the documentation of Kinto server `community`~~
 - Document how to map from an email to a FxA id `kinto`
 - Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`
 - have a unique home for the ecosystem `kinto` `community`
 - permissions on records + GET collection `cliquet` `payments`
 
 ## #3
-- create a cliquet backend for sync `cliquet` `sync`
+- ~~create a cliquet backend for sync `cliquet` `sync`~~
 - Use OAuth2 scopes for permissions `kinto`
-- improve documentation and tutorials `kinto` `cliquet` `community`
-- write demonstration applications (kept for firefox os) `kinto` `community`
+- ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
+- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
 - handle conflict/validation errors (on uniqueness for batch) `kinto.js`
 
 ## Not prioritized:
