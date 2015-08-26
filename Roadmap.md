@@ -12,12 +12,13 @@ Ordered by importance:
 - ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
 - ~~Have a python client `kinto.py` `payments`~~
 - ~~create a cliquet backend for sync `cliquet` `sync`~~
-- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
 - ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
-- ~~Add a crypto layer in `kinto.js`~~
+- Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`
 
 ## #3
+- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
 - ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
+- Add a crypto layer in `kinto.js`
 - Add schema validation ``kinto``
 - Permissions on records + GET collection `cliquet` `payments`
 - Allow storing data on collections `go faster` `kinto`
@@ -27,7 +28,6 @@ Ordered by importance:
 
 - Document how to map from an email to a FxA id `kinto`
 - Support service discovery ``kinto``
-- Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`
 - have a unique home for the ecosystem `kinto` `community`
 
 
