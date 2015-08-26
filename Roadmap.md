@@ -13,7 +13,7 @@ Ordered by importance:
 - ~~Have a python client `kinto.py` `payments`~~
 - ~~create a cliquet backend for sync `cliquet` `sync`~~
 - ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
-- ~~Add pagination + batch limit on the client + ~~server~~ `kinto` `kinto.js`~~
+- ~~Add pagination + batch limit on the client + server~~ `kinto` `kinto.js`
 
 ## #3
 - ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
