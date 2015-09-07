@@ -1,0 +1,1 @@
+Join us on irc.mozilla.org #storage if you need any information.
