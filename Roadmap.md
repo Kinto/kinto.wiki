@@ -21,19 +21,19 @@ Ordered by importance:
 - ~~Add schema validation ``kinto``~~
 - ~~Permissions on records + GET collection `cliquet` `payments`~~
 - ~~Allow storing data on collections `go faster` `kinto`~~
-- Add a crypto layer in `kinto.js`
 - Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`
+- Add a crypto layer in `kinto.js`
 
 ## #4
 
-- Handle permissions in kinto.js ``kinto.js``
+- kinto web admin console ``kwac``
 - Document how to map from an email to a FxA id `kinto`
+- Handle permissions in kinto.js ``kinto.js``
 - Support service discovery ``kinto``
 - have a unique home for the ecosystem `kinto` `community`
 
 ## Not prioritized:
 
-- kinto web admin console ``kwac``
 - Use OAuth2 scopes for permissions `kinto`
 - handle concurrency locally ``kinto.js``
 - proxy search on indexed content ``cliquet`` ``plugin?``
