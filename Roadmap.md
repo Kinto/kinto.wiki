@@ -26,17 +26,15 @@ Ordered by importance:
 
 ## #4
 
+- Handle permissions in kinto.js ``kinto.js``
 - Document how to map from an email to a FxA id `kinto`
 - Support service discovery ``kinto``
 - have a unique home for the ecosystem `kinto` `community`
 
-
 ## Not prioritized:
 
+- kinto web admin console ``kwac``
 - Use OAuth2 scopes for permissions `kinto`
 - handle concurrency locally ``kinto.js``
-- handle permissions in kinto.js ``kinto.js``
-
 - proxy search on indexed content ``cliquet`` ``plugin?``
-- kinto web admin console ``kwac``
-- kinto-cli `payments`
+- kinto-cli
