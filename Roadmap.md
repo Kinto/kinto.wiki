@@ -26,10 +26,12 @@ Ordered by importance:
 
 ## #4
 
-- kinto web admin console ``kwac``
-- Document how to map from an email to a FxA id `kinto`
+- Signing collections and integrity ``kinto.js`` ``go faster``
+- Modify collection attributes `kinto.js` `AMO`
+- kinto web admin console `kwac`
+- Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
 - Handle permissions in kinto.js ``kinto.js``
-- Support service discovery ``kinto``
+- Support service discovery ``kinto`` `internship`
 - have a unique home for the ecosystem `kinto` `community`
 
 ## Not prioritized:
