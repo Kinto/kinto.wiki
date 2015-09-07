@@ -18,10 +18,10 @@ Ordered by importance:
 ## #3
 - ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
 - ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
-- Add a crypto layer in `kinto.js`
 - ~~Add schema validation ``kinto``~~
 - ~~Permissions on records + GET collection `cliquet` `payments`~~
 - ~~Allow storing data on collections `go faster` `kinto`~~
+- Add a crypto layer in `kinto.js`
 - Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`
 
 ## #4
