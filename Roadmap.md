@@ -40,3 +40,5 @@ Ordered by importance:
 - handle concurrency locally ``kinto.js``
 - proxy search on indexed content ``cliquet`` ``plugin?``
 - kinto-cli
+- file attachments
+- size quotas
