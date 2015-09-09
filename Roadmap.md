@@ -15,7 +15,7 @@ Ordered by importance:
 - ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
 - ~~Add pagination + batch limit on the client + server~~ `kinto` `kinto.js`
 
-## #3
+## #3 **✓**
 - ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
 - ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
 - ~~Add schema validation ``kinto``~~
