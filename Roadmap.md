@@ -1,4 +1,4 @@
-This is a rough roadmap for the future of Kinto. At the end of each item, you can fin which project it's attached to, and which use-case it's serving.
+This is a rough roadmap for the future of Kinto. At the end of each item, you can find which project it is attached to, and which use-case it is serving.
 
 Ordered by importance:
 
