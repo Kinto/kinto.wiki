@@ -104,6 +104,10 @@ https://github.com/gritzko/swarm
 
 https://morph.is
 
+### Telepat
+
+https://github.com/telepat-io/telepat-api
+
 ## Design
 
 ### Field names
