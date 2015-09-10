@@ -96,6 +96,14 @@ ush
 
 ### Kinvey, Backendless ...
 
+### Swarm
+
+https://github.com/gritzko/swarm
+
+### Morphis
+
+https://morph.is
+
 ## Design
 
 ### Field names
