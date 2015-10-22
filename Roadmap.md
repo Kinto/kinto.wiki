@@ -25,7 +25,7 @@ Ordered by importance:
 
 ## #4
 
-- Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`
+- ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
 - Add a crypto layer in `kinto.js`
 - Signing collections and integrity ``kinto.js`` ``go faster``
 - kinto web admin console `kwac`
