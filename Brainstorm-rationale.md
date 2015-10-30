@@ -11,15 +11,17 @@
 * pluggable auth
 * private data per user
 * sorting/filtering on arbitrary field
-* *schema validation through simple front Cliquet app*
+* JSON schema validation
 * plugin system via Pyramid/Cliquet
 
-*future*
-
 * single record sharing
+
+*future (<2016)*
+
 * pub/sub for notifications
 * attachments/files API
-* schema validation rules via API
+* signatures on data (integrity)
+
 
 ### CouchDB
 
