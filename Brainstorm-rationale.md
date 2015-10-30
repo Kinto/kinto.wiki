@@ -120,6 +120,11 @@ http://kuzzle.io/
 
 http://www.openi-ict.eu/
 
+### Reindex
+
+* GraphQL
+* Not open source
+
 ## Design
 
 ### Field names
