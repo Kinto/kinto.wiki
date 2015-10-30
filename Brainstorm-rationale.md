@@ -112,6 +112,14 @@ https://github.com/telepat-io/telepat-api
 
 http://gun.js.org
 
+### Kuzzle.io
+
+http://kuzzle.io/
+
+### OPENi personal cloudlet
+
+http://www.openi-ict.eu/
+
 ## Design
 
 ### Field names
