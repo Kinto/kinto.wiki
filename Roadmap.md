@@ -29,16 +29,16 @@ Ordered by importance:
 - Add a crypto layer in `kinto.js`
 - Signing collections and integrity ``kinto.js`` ``go faster``
 - kinto web admin console `kwac`
-- Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
-- Handle permissions in kinto.js ``kinto.js``
+- file attachments
 - Support service discovery ``kinto`` `internship`
 - Have a unique home for the ecosystem `kinto` `community`
 
 ## Not prioritized:
 
+- Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
+- Handle permissions in kinto.js ``kinto.js``
 - Use OAuth2 scopes for permissions `kinto`
 - handle concurrency locally ``kinto.js``
 - proxy search on indexed content ``cliquet`` ``plugin?``
 - kinto-cli
-- file attachments
 - size quotas
