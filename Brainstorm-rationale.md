@@ -13,7 +13,6 @@
 * sorting/filtering on arbitrary field
 * JSON schema validation
 * plugin system via Pyramid/Cliquet
-
 * single record sharing
 
 *future (<2016)*
@@ -126,6 +125,14 @@ http://www.openi-ict.eu/
 
 * GraphQL
 * Not open source
+
+### DreamFactory
+
+https://www.dreamfactory.com/
+
+### BaasBox
+
+http://www.baasbox.com/
 
 ## Design
 
