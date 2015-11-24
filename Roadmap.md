@@ -35,6 +35,7 @@ Ordered by importance:
 
 ## Not prioritized:
 
+- API to obtain history of changes
 - Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
 - Handle permissions in kinto.js ``kinto.js``
 - Use OAuth2 scopes for permissions `kinto`
