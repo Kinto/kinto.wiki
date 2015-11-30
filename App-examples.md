@@ -1,10 +1,10 @@
 Demos
 
-* [Kinto.js + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/)
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/)
 * [Kinto file attachments](https://github.com/Kinto/kinto-attachment/tree/master/demo)
 * [Kinto live sync](https://github.com/leplatrem/cliquet-pusher/tree/master/demo)
 * [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example)
+* [Kinto.js + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/)
 
 Applications
 
