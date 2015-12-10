@@ -6,6 +6,7 @@ Demos
 * [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example)
 * [Kinto.js + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/)
 * [Kinto.js + fullCalendar](http://leplatrem.github.io/kinto-demo-calendar/)
+* [Kinto.js TodoMVC](http://natim.github.io/kinto-demo-todomvc/)
 
 Applications
 
