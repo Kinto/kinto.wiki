@@ -2,11 +2,11 @@ Demos
 
 * [Kinto.js Basic Sync](https://github.com/mozilla-services/kinto.js) [live demo](http://kinto.github.io/kinto.js/)
 * [Kinto.js TodoMVC](http://natim.github.io/kinto-demo-todomvc/)  [live demo](http://natim.github.io/kinto-demo-todomvc/)
-* [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) [live demo](http://kinto.github.io/kinto-react-boilerplate/)
 * [Kinto file attachments](https://github.com/Kinto/kinto-attachment/)  [live demo]()
-* [Kinto live sync](https://github.com/leplatrem/cliquet-pusher)   [live demo](http://leplatrem.github.io/cliquet-pusher/)
 * [Kinto.js + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/) [live demo](https://github.com/leplatrem/kinto-demo-leaflet)  `offline` `service-workers`
+* [Kinto live sync](https://github.com/leplatrem/cliquet-pusher)   [live demo](http://leplatrem.github.io/cliquet-pusher/)
 * [Kinto.js + fullCalendar](http://leplatrem.github.io/kinto-demo-calendar/) [live demo](http://leplatrem.github.io/kinto-demo-calendar/)  `live-sync`  `firefox-accounts`
+* [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) [live demo](http://kinto.github.io/kinto-react-boilerplate/)
 
 Tutorials
 
