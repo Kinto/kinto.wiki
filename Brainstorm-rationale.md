@@ -76,7 +76,7 @@ https://github.com/cozy/cozy-data-system/wiki/Api
 * MongoDB
 * https://github.com/deployd/deployd
 
-### Loopbackush
+### Loopback
 
 * Node dev API
 * http://loopback.io
@@ -137,6 +137,21 @@ http://www.baasbox.com/
 ### Usergrid
 
 Apache Usergrid
+
+## summadb
+
+CouchDB-like with fined-grained permissions
+
+https://github.com/fiatjaf/summadb
+
+## iceden
+
+poorman parse 
+https://github.com/jprichardson/iceden
+
+## deepstream
+
+http://deepstream.io/
 
 ## Design
 
