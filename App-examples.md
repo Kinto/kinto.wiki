@@ -2,7 +2,7 @@ Demos
 
 * [Kinto.js TodoMVC](http://natim.github.io/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/)
 * [Kinto.js Sync result](https://github.com/mozilla-services/kinto.js) — [live demo](http://kinto.github.io/kinto.js/)
-* [Kinto + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/) — [live demo](https://github.com/leplatrem/kinto-demo-leaflet)
+* [Kinto + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/) — [live demo](https://github.com/leplatrem/kinto-demo-leaflet) `vanilla`
 * [Kinto.js + Leaflet + Service Workers](http://leplatrem.github.io/kinto-offline-leaflet/) — [live demo](https://github.com/leplatrem/kinto-offline-leaflet) `offline` `service-workers`
 * [Kinto live sync](https://github.com/leplatrem/cliquet-pusher) — [live demo](http://leplatrem.github.io/cliquet-pusher/) `live-sync`
 * [Kinto.js + fullCalendar](http://leplatrem.github.io/kinto-demo-calendar/) — [live demo](http://leplatrem.github.io/kinto-demo-calendar/)  `live-sync`  `firefox-accounts`
