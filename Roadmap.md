@@ -26,10 +26,11 @@ Ordered by importance:
 ## #4
 
 - ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
+- ~~kinto web admin console `kwac`~~
+- ~~file attachments~~
+- ~~formbuilder (lib)~~
 - Add a crypto layer in `kinto.js`
 - Signing collections and integrity ``kinto.js`` ``go faster``
-- kinto web admin console `kwac`
-- file attachments
 - Support service discovery ``kinto`` `internship`
 - Have a unique home for the ecosystem `kinto` `community`
 
