@@ -19,9 +19,6 @@
 
 [see roadmap](https://github.com/Kinto/kinto/wiki/Roadmap)
 
-* signatures on data (integrity)
-
-
 ### CouchDB
 
 * Requires definition of permanent views
