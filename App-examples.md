@@ -20,3 +20,13 @@ Applications
 * [Kinto Admin](https://github.com/Kinto/kinto-admin). A Web UI to administrate Kinto records `kinto.js` `react` `redux`.
 * [Kinto Telegram Wall](https://github.com/leplatrem/kinto-telegram-wall). Publish media content on a Web page via a Telegram bot `kinto.py`  ([used at Mozlando](http://mozlando.notmyidea.org/))
 * [Kinto AMO blocklist](http://mozilla-services.github.io/amo-blocklist-ui/). Kinto-Admin in the context Mozilla Firefox blocklists `kinto-admin`
+
+
+
+
+## App ideas
+
+- Photo map (take a localised pictures and put them on a map)
+- Gift wish list with reserved spot so that two people don't buy the same one.
+- I really hate money
+- A Kinto extension that help you to configure your kinto instance
