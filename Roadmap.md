@@ -2,6 +2,7 @@ This is a rough roadmap for the future of Kinto. At the end of each item, you ca
 
 Ordered by importance:
 
+# 2015 
 ## #1 **✓**
 - ~~Rename cliquetis to kinto.js `kinto.js`~~
 - ~~Implicit creation of collections in personal buckets `kinto`~~
@@ -23,24 +24,52 @@ Ordered by importance:
 - ~~Allow storing data on collections `go faster` `kinto`~~
 - ~~Modify collection attributes `kinto.js` `AMO`~~
 
-## #4
+## #4 **✓**
 
 - ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
 - ~~kinto web admin console `kwac`~~
 - ~~file attachments~~
 - ~~formbuilder (lib)~~
+
+
+# 2016
+
+## #P1
+
+- Transaction for incoming data `kinto.js`
+- Cursor based query for IndexDB `kinto.js`
 - Add a crypto layer in `kinto.js`
-- Signing collections and integrity ``kinto.js`` ``go faster``
-- Support service discovery ``kinto`` `internship`
+- Documentation / Onboarding / Persona Rails
 - Have a unique home for the ecosystem `kinto` `community`
+- Create collections and buckets in kinto admin
+- Edit collection schema in kinto admin
+- Support service discovery ``kinto`` `internship`
+- Notifications documentation
+- Kinto logo
 
-## Not prioritized:
+## #P2
 
+- Signing collections and integrity ``kinto.js`` ``go faster``
+- Find potential hosting services
+- Get in touch with communities
+- Built-in main OAuth providers
+- User token management for permissions delegation.
+- fetchLimit for sync
+
+## #P3
+
+- Bridge between offline-first protocols on client side.
 - API to obtain history of changes
+- Synchronise existing IndexDB
+- Server to server replication
+
+
+## Not prioritised:
+
 - Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
 - Handle permissions in kinto.js ``kinto.js``
-- Use OAuth2 scopes for permissions `kinto`
-- handle concurrency locally ``kinto.js``
 - proxy search on indexed content ``cliquet`` ``plugin?``
-- kinto-cli
 - size quotas
+- Sync over WebRTC
+- File attachment in kinto admin
+- Expose Kinto server capabilities (installed plugins)
