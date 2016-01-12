@@ -14,11 +14,11 @@
 * JSON schema validation
 * plugin system via Pyramid/Cliquet
 * single record sharing
-
-*future (<2016)*
-
 * pub/sub for notifications
 * attachments/files API
+
+[see roadmap](https://github.com/Kinto/kinto/wiki/Roadmap)
+
 * signatures on data (integrity)
 
 
