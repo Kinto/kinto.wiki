@@ -21,14 +21,13 @@ Applications
 * [Kinto Telegram Wall](https://github.com/leplatrem/kinto-telegram-wall). Publish media content on a Web page via a Telegram bot `kinto.py`  ([used at Mozlando](http://mozlando.notmyidea.org/))
 * [Kinto AMO blocklist](http://mozilla-services.github.io/amo-blocklist-ui/). Kinto-Admin in the context Mozilla Firefox blocklists `kinto-admin`
 
-
-
-
 ## App ideas
 
 - Photo map (take a localised pictures and put them on a map)
-- Gift wish list with reserved spot so that two people don't buy the same one.
+- Gifts wishlist, where you can reserve ideas to avoid duplicate presents
 - [I really hate money](https://github.com/almet/ireallyhatemoney)
-- A Kinto extension that help you to configure your kinto instance
-- A Kanban Board
+- A Kinto browser extension that help you to configure your kinto instance
 - [Porting Kept to Kinto.js](https://github.com/n1k0/kept)
+- Game levels of Guessign
+- Google Forms alternative (*under construction*)
+- A Kanban Board
