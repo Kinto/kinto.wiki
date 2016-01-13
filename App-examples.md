@@ -28,6 +28,6 @@ Applications
 - [I really hate money](https://github.com/almet/ireallyhatemoney)
 - A Kinto browser extension that help you to configure your kinto instance
 - [Porting Kept to Kinto.js](https://github.com/n1k0/kept)
-- Game levels of Guessign
+- Game levels of [Guessign](https://github.com/leplatrem/guessign/)
 - Google Forms alternative (*under construction*)
 - A Kanban Board
