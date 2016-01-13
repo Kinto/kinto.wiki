@@ -30,3 +30,5 @@ Applications
 - Gift wish list with reserved spot so that two people don't buy the same one.
 - I really hate money
 - A Kinto extension that help you to configure your kinto instance
+- A Kanban Board
+- Porting Kept to Kinto.js
