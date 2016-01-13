@@ -28,7 +28,7 @@ Applications
 
 - Photo map (take a localised pictures and put them on a map)
 - Gift wish list with reserved spot so that two people don't buy the same one.
-- I really hate money
+- [I really hate money](https://github.com/almet/ireallyhatemoney)
 - A Kinto extension that help you to configure your kinto instance
 - A Kanban Board
-- Porting Kept to Kinto.js
+- [Porting Kept to Kinto.js](https://github.com/n1k0/kept)
