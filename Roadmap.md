@@ -66,6 +66,7 @@ Ordered by importance:
 
 ## Not prioritised:
 
+- Plug notifications on transactions
 - Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
 - Handle permissions in kinto.js ``kinto.js``
 - proxy search on indexed content ``cliquet`` ``plugin?``
