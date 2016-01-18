@@ -21,7 +21,7 @@ Applications
 * [Kinto Telegram Wall](https://github.com/leplatrem/kinto-telegram-wall). Publish media content on a Web page via a Telegram bot `kinto.py`  ([used at Mozlando](http://mozlando.notmyidea.org/))
 * [Kinto AMO blocklist](http://mozilla-services.github.io/amo-blocklist-ui/). Kinto-Admin in the context Mozilla Firefox blocklists `kinto-admin`
 
-## App ideas
+## Random ideas
 
 - Photo map (take a localised pictures and put them on a map)
 - Gifts wishlist, where you can reserve ideas to avoid duplicate presents
@@ -31,3 +31,7 @@ Applications
 - Game levels of [Guessign](https://github.com/leplatrem/guessign/)
 - Google Forms alternative (*under construction*)
 - A Kanban Board
+- A book of recipes for the season
+- Friendly places: create maps for specific places *(dev-friendly, pet-friendly, vegan-friendly, kids-friendly...)*
+
+See [awesome app ideas](https://github.com/tastejs/awesome-app-ideas)
