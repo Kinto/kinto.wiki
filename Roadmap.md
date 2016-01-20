@@ -74,3 +74,4 @@ Ordered by importance:
 - Sync over WebRTC
 - File attachment in kinto admin
 - Expose Kinto server capabilities (installed plugins)
+- Track author of record
