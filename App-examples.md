@@ -1,11 +1,11 @@
 Demos
 
-* [Kinto.js TodoMVC](http://natim.github.io/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/)
+* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/)
 * [Kinto.js Sync result](https://github.com/mozilla-services/kinto.js) — [live demo](http://kinto.github.io/kinto.js/)
-* [Kinto + Leaflet](http://leplatrem.github.io/kinto-demo-leaflet/) — [live demo](https://github.com/leplatrem/kinto-demo-leaflet) `vanilla`
-* [Kinto.js + Leaflet + Service Workers](http://leplatrem.github.io/kinto-offline-leaflet/) — [live demo](https://github.com/leplatrem/kinto-offline-leaflet) `offline` `service-workers`
+* [Kinto + Leaflet](https://github.com/leplatrem/kinto-demo-leaflet) — [live demo](http://leplatrem.github.io/kinto-demo-leaflet/) `vanilla`
+* [Kinto.js + Leaflet + Service Workers](https://github.com/leplatrem/kinto-offline-leaflet) — [live demo](http://leplatrem.github.io/kinto-offline-leaflet/) `offline` `service-workers`
 * [Kinto live sync](https://github.com/leplatrem/cliquet-pusher) — [live demo](http://leplatrem.github.io/cliquet-pusher/) `live-sync`
-* [Kinto.js + fullCalendar](http://leplatrem.github.io/kinto-demo-calendar/) — [live demo](http://leplatrem.github.io/kinto-demo-calendar/)  `live-sync`  `firefox-accounts`
+* [Kinto.js + fullCalendar](https://github.com/leplatrem/kinto-demo-calendar/) — [live demo](http://leplatrem.github.io/kinto-demo-calendar/)  `live-sync`  `firefox-accounts`
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](http://kinto.github.io/kinto-react-boilerplate/)
 * [Kinto file attachments](https://github.com/Kinto/kinto-attachment/) — [live demo](http://kinto.github.io/kinto-attachment) `kinto-attachment` `plugin`
 
