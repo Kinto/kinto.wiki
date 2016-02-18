@@ -46,6 +46,8 @@ Ordered by importance:
 - Support service discovery ``kinto`` `internship`
 - Notifications documentation
 - Kinto logo
+- Notifications by email
+- Authorship on records
 
 ## #P2
 
