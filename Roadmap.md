@@ -8,7 +8,7 @@ Ordered by importance:
 - [Notifications by email](https://github.com/Kinto/kinto-emailer)
 - [Kinto logo](https://github.com/mozilla/Community-Design/issues/21)
 - [Server to server replication](https://github.com/Kinto/kinto.py/blob/master/kinto_client/replication.py)
-- [~~proxy search on indexed content ``cliquet`` ``plugin?``~~](http://kinto.readthedocs.org/en/latest/tutorials/write-plugin.html)
+- [proxy search on indexed content ``cliquet`` ``plugin?``](http://kinto.readthedocs.org/en/latest/tutorials/write-plugin.html)
 
 ## #P1
 
