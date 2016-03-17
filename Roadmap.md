@@ -76,7 +76,7 @@ Ordered by importance:
 - [~~Support service discovery ``kinto`` `internship`~~](https://github.com/Kinto/kinto-discovery-lib)
 - [~~Notifications documentation~~](http://kinto.readthedocs.org/en/latest/tutorials/notifications-custom.html)
 - [~~Signing collections and integrity ``kinto.js`` ``go faster``~~](https://github.com/Kinto/kinto-signer)
-- [Find potential hosting services](http://kinto.readthedocs.org/en/latest/get-started.html#deploy-an-instance-on-heroku)
+- [~~Find potential hosting services~~](http://kinto.readthedocs.org/en/latest/get-started.html#deploy-an-instance-on-heroku)
 - ~~Plug notifications on transactions~~
 - [~~File attachment in kinto admin~~](https://github.com/Kinto/kinto-attachment)
 - ~~Expose Kinto server capabilities (installed plugins)~~
