@@ -34,46 +34,47 @@ Ordered by importance:
 
 # 2016
 
+## 1
+- [~~Support service discovery ``kinto`` `internship`~~](https://github.com/Kinto/kinto-discovery-lib)
+- [~~Notifications documentation~~](http://kinto.readthedocs.org/en/latest/tutorials/notifications-custom.html)
+- [~~Signing collections and integrity ``kinto.js`` ``go faster``~~](https://github.com/Kinto/kinto-signer)
+- [Find potential hosting services](http://kinto.readthedocs.org/en/latest/get-started.html#deploy-an-instance-on-heroku)
+- ~~Plug notifications on transactions~~
+- [~~File attachment in kinto admin~~](https://github.com/Kinto/kinto-attachment)
+- ~~Expose Kinto server capabilities (installed plugins)~~
+
+## WIP
+
+- [Have a unique home for the ecosystem `kinto` `community`](http://www.kinto-storage.org/)
+- [Notifications by email](https://github.com/Kinto/kinto-emailer)
+- [Kinto logo](https://github.com/mozilla/Community-Design/issues/21)
+- [Server to server replication](https://github.com/Kinto/kinto.py/blob/master/kinto_client/replication.py)
+- [~~proxy search on indexed content ``cliquet`` ``plugin?``~~](http://kinto.readthedocs.org/en/latest/tutorials/write-plugin.html)
+
 ## #P1
 
 - Transaction for incoming data `kinto.js`
 - Cursor based query for IndexDB `kinto.js`
-- Add a crypto layer in `kinto.js`
+- [Add a crypto layer in `kinto.js`](http://www.servicedenuages.fr/en/kinto-encryption-example)
 - Documentation / Onboarding / Persona Rails
-- Have a unique home for the ecosystem `kinto` `community`
 - Create collections and buckets in kinto admin
 - Edit collection schema in kinto admin
-- Support service discovery ``kinto`` `internship`
-- Notifications documentation
-- Kinto logo
-- Notifications by email
 - Authorship on records
+- API to obtain history of changes
 
 ## #P2
 
-- Signing collections and integrity ``kinto.js`` ``go faster``
-- Find potential hosting services
 - Get in touch with communities
-- Built-in main OAuth providers
+- [Built-in main OAuth providers](https://github.com/Kinto/kinto/issues/509)
 - User token management for permissions delegation.
 - fetchLimit for sync
-
-## #P3
-
-- Bridge between offline-first protocols on client side.
-- API to obtain history of changes
-- Synchronise existing IndexDB
-- Server to server replication
 
 
 ## Not prioritised:
 
-- Plug notifications on transactions
 - Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
 - Handle permissions in kinto.js ``kinto.js``
-- proxy search on indexed content ``cliquet`` ``plugin?``
-- size quotas
+- Size quotas
 - Sync over WebRTC
-- File attachment in kinto admin
-- Expose Kinto server capabilities (installed plugins)
-- Track author of record
+- Synchronise existing IndexedDB
+- Bridge between offline-first protocols on client side.
