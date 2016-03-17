@@ -2,47 +2,6 @@ This is a rough roadmap for the future of Kinto. At the end of each item, you ca
 
 Ordered by importance:
 
-# 2015 
-## #1 **✓**
-- ~~Rename cliquetis to kinto.js `kinto.js`~~
-- ~~Implicit creation of collections in personal buckets `kinto`~~
-- ~~fix compatibility with kinto `kinto.js` `kinto`~~
-- ~~Add default user buckets `kinto`~~
-
-## #2 **✓**
-- ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
-- ~~Have a python client `kinto.py` `payments`~~
-- ~~create a cliquet backend for sync `cliquet` `sync`~~
-- ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
-- ~~Add pagination + batch limit on the client + server~~ `kinto` `kinto.js`
-
-## #3 **✓**
-- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
-- ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
-- ~~Add schema validation ``kinto``~~
-- ~~Permissions on records + GET collection `cliquet` `payments`~~
-- ~~Allow storing data on collections `go faster` `kinto`~~
-- ~~Modify collection attributes `kinto.js` `AMO`~~
-
-## #4 **✓**
-
-- ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
-- ~~kinto web admin console `kwac`~~
-- ~~file attachments~~
-- ~~formbuilder (lib)~~
-
-
-# 2016
-
-## 1
-- [~~Support service discovery ``kinto`` `internship`~~](https://github.com/Kinto/kinto-discovery-lib)
-- [~~Notifications documentation~~](http://kinto.readthedocs.org/en/latest/tutorials/notifications-custom.html)
-- [~~Signing collections and integrity ``kinto.js`` ``go faster``~~](https://github.com/Kinto/kinto-signer)
-- [Find potential hosting services](http://kinto.readthedocs.org/en/latest/get-started.html#deploy-an-instance-on-heroku)
-- ~~Plug notifications on transactions~~
-- [~~File attachment in kinto admin~~](https://github.com/Kinto/kinto-attachment)
-- ~~Expose Kinto server capabilities (installed plugins)~~
-
 ## WIP
 
 - [Have a unique home for the ecosystem `kinto` `community`](http://www.kinto-storage.org/)
@@ -78,3 +37,46 @@ Ordered by importance:
 - Sync over WebRTC
 - Synchronise existing IndexedDB
 - Bridge between offline-first protocols on client side.
+
+----
+
+# 2015 
+## #1 **✓**
+- ~~Rename cliquetis to kinto.js `kinto.js`~~
+- ~~Implicit creation of collections in personal buckets `kinto`~~
+- ~~fix compatibility with kinto `kinto.js` `kinto`~~
+- ~~Add default user buckets `kinto`~~
+
+## #2 **✓**
+- ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
+- ~~Have a python client `kinto.py` `payments`~~
+- ~~create a cliquet backend for sync `cliquet` `sync`~~
+- ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
+- ~~Add pagination + batch limit on the client + server~~ `kinto` `kinto.js`
+
+## #3 **✓**
+- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
+- ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
+- ~~Add schema validation ``kinto``~~
+- ~~Permissions on records + GET collection `cliquet` `payments`~~
+- ~~Allow storing data on collections `go faster` `kinto`~~
+- ~~Modify collection attributes `kinto.js` `AMO`~~
+
+## #4 **✓**
+
+- ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
+- ~~kinto web admin console `kwac`~~
+- ~~file attachments~~
+- ~~formbuilder (lib)~~
+
+
+# 2016
+
+## #1 **✓**
+- [~~Support service discovery ``kinto`` `internship`~~](https://github.com/Kinto/kinto-discovery-lib)
+- [~~Notifications documentation~~](http://kinto.readthedocs.org/en/latest/tutorials/notifications-custom.html)
+- [~~Signing collections and integrity ``kinto.js`` ``go faster``~~](https://github.com/Kinto/kinto-signer)
+- [Find potential hosting services](http://kinto.readthedocs.org/en/latest/get-started.html#deploy-an-instance-on-heroku)
+- ~~Plug notifications on transactions~~
+- [~~File attachment in kinto admin~~](https://github.com/Kinto/kinto-attachment)
+- ~~Expose Kinto server capabilities (installed plugins)~~
