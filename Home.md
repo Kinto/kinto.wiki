@@ -1,7 +1,7 @@
 Welcome to the *Kinto* wiki!
 
 
-You want something to work on, have a look at our easy-picks:
+You want something to work on, have a look at our easy-picks, either per project by looking this list, or by going to [our awesome dashboard](http://kinto.github.io/help/?showOpen=true&showClosed=false&showCommented=true&showUncommented=true&showIssues=true&showPullRequests=false&last24Hours=false&repos=null&labels=easy-pick&milestones=null&usernames=null#kinto)!
 
 * [Kinto](https://github.com/Kinto/kinto/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy-pick)
 * [Kinto.py](https://github.com/Kinto/kinto.py/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy-pick)
