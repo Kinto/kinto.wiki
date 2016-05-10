@@ -80,3 +80,13 @@ Ordered by importance:
 - ~~Plug notifications on transactions~~
 - [~~File attachment in kinto admin~~](https://github.com/Kinto/kinto-attachment)
 - ~~Expose Kinto server capabilities (installed plugins)~~
+
+# Protocol v2
+
+- Split attributes and metadata (`id`, `last_modified`, `schema`, `attachment`)
+- Switch timestamp from integer to string
+- Timestamps should not be based on current clock, use a safe and robust sequence
+- Rename `last_modified` to `timestamp` in records
+- Hide permissions when to permission to read
+
+
