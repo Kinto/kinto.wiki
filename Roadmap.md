@@ -88,5 +88,7 @@ Ordered by importance:
 - Timestamps should not be based on current clock, use a safe and robust sequence
 - Rename `last_modified` to `timestamp` in records
 - Hide permissions when to permission to read
+- Batch response status and transaction rollback 
+- [Existing record in conflict responses should be nested in data](https://github.com/mozilla-services/cliquet/issues/679)
 
 
