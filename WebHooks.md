@@ -1,0 +1,42 @@
+# Blueprint for push endpoint registration
+
+Goal: Have a way to notify clients when "something" happens.
+
+1. In-app notifications: I'm a client and I need to know when new data
+has been added to the collection
+2. Service integration: I'm a service and I want to know when new data
+has been added to the collection
+
+In both cases, the client/service registers on the Kinto server.
+
+## Flow
+
+If a recipient wants to be notified, it registers its webpush URL
+on a `/notifications/webpush` endpoint.
+The `/notifications` prefix is useful in order to have multiple
+notification systems (webpush is one but there could be others i.e emails or webhooks).
+
+This information expires after a duration defined on the server (1 day for webpush, never for webhooks).
+
+webhooks and webpush notification can only be put on users, for anonymous user a basicauth random token can be used.
+
+### Request / Response flow
+
+Depending its need, the client asks to be notified when some
+modification occurs. In order to do so, it can ask to be notified on
+different endpoints (buckets, collections, records) and for different
+operations ("read", "write")
+
+```
+> POST /notifications/webpush
+{
+  data: {
+    "pushURLs": ["https://push.mozilla.com/57325ff5-f07b-4816-86f6-8a614a9aa7db"],
+    "triggers": {
+      "/buckets/blocklists/collections/*/records": ["write"],
+    }
+  }]
+}
+```
+
+The notification endpoint is global for a user and all her notification rules are available here.
