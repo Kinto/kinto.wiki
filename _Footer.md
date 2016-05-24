@@ -1,1 +1,1 @@
-Join us on irc.mozilla.org #storage if you need any information.
+Join us on [irc.freenode.net #kinto](https://kiwiirc.com/client/irc.freenode.net/?#kinto) if you need any information.
