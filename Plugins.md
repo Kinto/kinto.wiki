@@ -33,3 +33,7 @@ You can then create a batch request to get changes for all collections that you 
 ## Kinto Pusher
 
 [kinto-pusher](https://github.com/Kinto/kinto-pusher) let you send notification about collection changes to Pusher to deliver changes Push Notifications to people using your app.
+
+## Kinto Emailer
+
+[kinto-emailer](https://github.com/Kinto/kinto-emailer) let you send email notification on collection changes. You can define at email template at the bucket level and then activate the collection that will be able to send email in the config.
