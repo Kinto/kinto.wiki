@@ -6,9 +6,9 @@ It will helps people to find the right one for their use case.
 
   - [Kinto Attachments](#kinto-attachments)
   - [Kinto Changes](#kinto-changes)
-  - [Kinto Signer](#kinto-signer)
-  - [Kinto Pusher](#kinto-pusher)
   - [Kinto Emailer](#kinto-emailer)
+  - [Kinto Pusher](#kinto-pusher)
+  - [Kinto Signer](#kinto-signer)
   - [Kinto WebPush](#kinto-webpush)
 
 ## Kinto Attachments
