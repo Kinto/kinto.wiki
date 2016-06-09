@@ -29,3 +29,7 @@ You can then create a batch request to get changes for all collections that you 
 > This is useful only if you can have a Chain of trust for the signing certificate. If you don't you will not improve the security more than what SSL already gives you.
 > Moreover you cannot validate the chain of trust in javascript either because an attacker could change the Javascript validation code.
 > It is really likely that you will not be able to use this plugin in your security model if you are not using it at Mozilla.
+
+## Kinto Pusher
+
+[kinto-pusher](https://github.com/Kinto/kinto-pusher) let you send notification about collection changes to Pusher to deliver changes Push Notifications to people using your app.
