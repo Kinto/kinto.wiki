@@ -1,0 +1,15 @@
+Please register your Kinto Plugins in that page with a sort description.
+
+It will helps people to find the right one for their use case.
+
+Do not hesitate to join the IRC or Slack channel to ask questions, we will be there to help.
+
+## Kinto Attachments
+
+[kinto-attachment](https://github.com/Kinto/kinto-attachment) let you add attachment capabilities to your collection.
+
+You can link a file to a record that will be stored on a file backend (currently S3 or the Filesystem but others can be implemented too.)
+
+> The first question you may ask is why cannot I add multiple files per records, that's because Kinto is there to sync your data the simplest way possible, if we were to have multiple files per records, it would means that we need to sync the list of files as well. Rather than adding this level of complexity, we let you handle it directly at your data model level.
+
+> If you need multiple file for a record, just create a collection for your records and a collection per record (with the same id for instance) for the files linked to that record.
