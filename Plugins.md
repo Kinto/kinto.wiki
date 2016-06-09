@@ -13,3 +13,11 @@ You can link a file to a record that will be stored on a file backend (currently
 > The first question you may ask is why cannot I add multiple files per records, that's because Kinto is there to sync your data the simplest way possible, if we were to have multiple files per records, it would means that we need to sync the list of files as well. Rather than adding this level of complexity, we let you handle it directly at your data model level.
 
 > If you need multiple file for a record, just create a collection for your records and a collection per record (with the same id for instance) for the files linked to that record.
+
+## Kinto Changes
+
+[kinto-changes](https://github.com/Kinto/kinto-changes) let you monitor multiple collections changes with one HTTP call.
+
+Each time the collection changes, the kinto-changes collection will be updated. You will then be able to poll on the kinto-changes collection to monitor changes in any of your collection with one HTTP call.
+
+You can then create a batch request to get changes for all collections that you monitored and changed.
