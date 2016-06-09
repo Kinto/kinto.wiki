@@ -37,3 +37,7 @@ You can then create a batch request to get changes for all collections that you 
 ## Kinto Emailer
 
 [kinto-emailer](https://github.com/Kinto/kinto-emailer) let you send email notification on collection changes. You can define at email template at the bucket level and then activate the collection that will be able to send email in the config.
+
+## Kinto WebPush
+
+[kinto-webpush](https://github.com/Kinto/kinto-webpush) let you handle [WebPush notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) on collection changes, users can register to notifications they want to get in the Push subscription endpoint.
