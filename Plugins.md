@@ -1,8 +1,6 @@
-Please register your Kinto Plugins in that page with a sort description.
+Please register your Kinto Plugins on this page with an entry in the ToC and a sort description.
 
 It will helps people to find the right one for their use case.
-
-Do not hesitate to join the IRC or Slack channel to ask questions, we will be there to help.
 
 ## Table of Contents
 
