@@ -21,3 +21,11 @@ You can link a file to a record that will be stored on a file backend (currently
 Each time the collection changes, the kinto-changes collection will be updated. You will then be able to poll on the kinto-changes collection to monitor changes in any of your collection with one HTTP call.
 
 You can then create a batch request to get changes for all collections that you monitored and changed.
+
+## Kinto Signer
+
+[kinto-signer](https://github.com/Kinto/kinto-signer) sign your collection to makes sure nothing have been removed or altered between your upload and the client fetch. It is able to use the [Autograph service](https://github.com/mozilla-services/autograph) within a HSM
+
+> This is useful only if you can have a Chain of trust for the signing certificate. If you don't you will not improve the security more than what SSL already gives you.
+> Moreover you cannot validate the chain of trust in javascript either because an attacker could change the Javascript validation code.
+> It is really likely that you will not be able to use this plugin in your security model if you are not using it at Mozilla.
