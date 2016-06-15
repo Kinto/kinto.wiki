@@ -1,10 +1,10 @@
 Demos
 
 * [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/)
-* [Kinto.js Sync result](https://github.com/mozilla-services/kinto.js) — [live demo](http://kinto.github.io/kinto.js/)
+* [Kinto.js offline synchronization demo](https://github.com/Kinto/kinto.js) — [live demo](http://kinto.github.io/kinto.js/)
 * [Kinto + Leaflet](https://github.com/leplatrem/kinto-demo-leaflet) — [live demo](http://leplatrem.github.io/kinto-demo-leaflet/) `vanilla`
 * [Kinto.js + Leaflet + Service Workers](https://github.com/leplatrem/kinto-offline-leaflet) — [live demo](http://leplatrem.github.io/kinto-offline-leaflet/) `offline` `service-workers`
-* [Kinto live sync](https://github.com/leplatrem/cliquet-pusher) — [live demo](http://kinto.github.io/kinto-pusher/) `live-sync`
+* [Kinto live sync](https://github.com/Kinto/kinto-pusher) — [live demo](http://kinto.github.io/kinto-pusher/) `live-sync`
 * [Kinto.js + fullCalendar](https://github.com/leplatrem/kinto-demo-calendar/) — [live demo](http://leplatrem.github.io/kinto-demo-calendar/)  `live-sync`  `firefox-accounts`
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](http://kinto.github.io/kinto-react-boilerplate/)
 * [Kinto file attachments](https://github.com/Kinto/kinto-attachment/) — [live demo](http://kinto.github.io/kinto-attachment) `kinto-attachment` `plugin`
@@ -24,12 +24,12 @@ Applications
 
 ## Random ideas
 
-- Photo map (take a localised pictures and put them on a map)
+- Google Forms alternative (*under construction*)
+- Photo map (take a localized pictures and put them on a map)
 - Gifts wishlist, where you can reserve ideas to avoid duplicate presents
 - [I really hate money](https://github.com/almet/ireallyhatemoney)
 - [Porting Kept to Kinto.js](https://github.com/n1k0/kept)
 - Game levels of [Guessign](https://github.com/leplatrem/guessign/)
-- Google Forms alternative (*under construction*)
 - A Kanban Board
 - A book of recipes for the season
 - Friendly places: create maps for specific places *(dev-friendly, pet-friendly, vegan-friendly, kids-friendly...)*
