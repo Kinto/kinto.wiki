@@ -2,22 +2,11 @@ This is a rough roadmap for the future of Kinto. At the end of each item, you ca
 
 Ordered by importance:
 
-## WIP
-
-- [Have a unique home for the ecosystem `kinto` `community`](http://www.kinto-storage.org/)
-- [Notifications by email](https://github.com/Kinto/kinto-emailer)
-- [Kinto logo](https://github.com/mozilla/Community-Design/issues/21)
-- [Server to server replication](https://github.com/Kinto/kinto.py/blob/master/kinto_client/replication.py)
-- [proxy search on indexed content ``cliquet`` ``plugin?``](http://kinto.readthedocs.org/en/latest/tutorials/write-plugin.html)
-
 ## #P1
 
-- Transaction for incoming data `kinto.js`
-- Cursor based query for IndexDB `kinto.js`
+- [Have a unique home for the ecosystem `kinto` `community`](http://www.kinto-storage.org/)
 - [Add a crypto layer in `kinto.js`](http://www.servicedenuages.fr/en/kinto-encryption-example)
 - Documentation / Onboarding / Persona Rails
-- Create collections and buckets in kinto admin
-- Edit collection schema in kinto admin
 - Authorship on records
 - API to obtain history of changes
 
@@ -27,7 +16,6 @@ Ordered by importance:
 - [Built-in main OAuth providers](https://github.com/Kinto/kinto/issues/509)
 - User token management for permissions delegation.
 - fetchLimit for sync
-
 
 ## Not prioritised:
 
@@ -80,6 +68,27 @@ Ordered by importance:
 - ~~Plug notifications on transactions~~
 - [~~File attachment in kinto admin~~](https://github.com/Kinto/kinto-attachment)
 - ~~Expose Kinto server capabilities (installed plugins)~~
+
+## #2 **✓**
+
+- ~~Transaction for incoming data `kinto.js`~~
+- ~~Create collections and buckets in kinto admin~~
+- ~~Edit collection schema in kinto admin~~
+- [~~Server to server replication~~](https://github.com/Kinto/kinto.py/blob/master/kinto_client/replication.py)
+- [~~Kinto logo~~](https://github.com/mozilla/Community-Design/issues/21)
+- [~~proxy search on indexed content~~](http://kinto.readthedocs.org/en/latest/tutorials/write-plugin.html)
+- ~~Cursor based query for IndexDB `kinto.js`~~
+
+## #3 **✓**
+
+- Size quotas `plugin` `kinto`
+- [Notifications by email](https://github.com/Kinto/kinto-emailer) `plugin` `kinto`
+- WebPush integration `plugin` `kinto`
+- Permissions in `kinto-admin`
+- History / review changes `kinto-admin`
+- Plugin system for `kinto-admin`
+- Move Gecko storage adapter to mercurial `kinto.js`
+- Attachments helpers `kinto-http.js`
 
 # Protocol v2
 
