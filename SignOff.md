@@ -4,7 +4,7 @@ People of the reviewer group can change the collection status to `to-sign` to tr
 
 Today anyone with write permission on the collection can do it.
 
-What we want is to make sure only of the reviewer group can do it and that the editor who asked for the review cannot sign-off for they own changes.
+What we want is to make sure only of the reviewer group can do it and that the editor who asked for the review cannot sign-off for their own changes.
 
 ## Collection status flow
 
