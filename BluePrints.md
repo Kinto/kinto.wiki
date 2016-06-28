@@ -2,3 +2,4 @@
 
 * [Webhooks notification management](WebHooks)
 * [Firefox Account Scopes → Permissions](FxA-Scopes)
+* [Signoff before collection signature](SignOff)
