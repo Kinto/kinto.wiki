@@ -52,12 +52,12 @@ Read permissions of record are calculated by building a set containing all princ
     "last_modified": 1467278674621,
     "action": "create",
     "resource": {
-      "uri": "/buckets/2f9b1aaa-552d-48e8-1b78-371dd08688b3/collections/test"
+      "uri": "/buckets/2f9b1aaa-552d-48e8-1b78-371dd08688b3/collections/test",
       "resource_name": "collection",
       "bucket_id": "2f9b1aaa-552d-48e8-1b78-371dd08688b3",
       "collection_id": "test",
       "id": "test"
-    }
+    },
     "data": {
       "id": "test",
       "last_modified": 1467278674512
