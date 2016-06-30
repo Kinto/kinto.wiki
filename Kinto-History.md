@@ -70,6 +70,7 @@ Read permissions of record are calculated by building a set containing all princ
     "read": ["fxa:123456789012"]
   }
 }
+```
 
 ## Batch requests
 
