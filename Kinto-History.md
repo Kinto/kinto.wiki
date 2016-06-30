@@ -19,7 +19,7 @@ After [investigating multiple alternatives](http://pad.mocotoolsprod.net/p/imple
 
     /v1/buckets/staging/collections/history/records
 
-> However we need to make sure that this history collection won't be taken into account by other plugins such as the signer, changes, or the history itself (keeping track of the history would have interesting consequences)
+> We need to make sure that this history collection won't be taken into account by other plugins such as the signer, changes, or the history itself (keeping track of the history would have interesting consequences)
 
 ### Record properties
 
