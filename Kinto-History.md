@@ -80,6 +80,8 @@ The `AfterResourceChanged` impacted records event data of a batch request is spl
 
 A capability called «history» reveals presence of plugin with the list of resources pattern configured to have such a feature.
 
-## RSS content-type
+## Nice to have: RSS content-type
 
 The history resource accepts a RSS `application/rss+xml` content-type which allow to subscribe to a stream of modification for the bucket history. It accepts the same query string filters and respects the permissions policies.
+
+It is a nice-to-have and it might not be implemented as part as the the first version.
