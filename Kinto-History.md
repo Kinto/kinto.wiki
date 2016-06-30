@@ -80,8 +80,21 @@ The `AfterResourceChanged` impacted records event data of a batch request is spl
 
 A capability called «history» reveals presence of plugin with the list of resources pattern configured to have such a feature.
 
+## History pruning
+
+It might be interesting to think about for how long we want to keep the history for.
+
+Depending on the use case you might want to use one of the following pruning strategy:
+
+- The 5 last changes of a given record (when record are updated not so often)
+- The last 5 days of changes (when records are updated multiple times a week)
+- Keep the last 10000 changes in total for a bucket (for application that creates a lot of collections)
+- Add a way to let the administrator manually prune some records
+
+> We will wait for use-cases before implementing them; as such, all the strategies described above might not be implemented as part of the first version.
+
 ## Nice to have: RSS content-type
 
 The history resource accepts a RSS `application/rss+xml` content-type which allow to subscribe to a stream of modification for the bucket history. It accepts the same query string filters and respects the permissions policies.
 
-It is a nice-to-have and it might not be implemented as part as the the first version.
+> It is a nice-to-have and it might not be implemented as part as the the first version.
