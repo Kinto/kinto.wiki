@@ -49,6 +49,7 @@ Read permissions of record are calculated by building a set containing all princ
 {
   "data": {
     "who": "fxa:123456789012",
+    "when": "2016-07-04T11:34:15.513795",
     "last_modified": 1467278674621,
     "action": "create",
     "resource": {
@@ -74,11 +75,11 @@ Read permissions of record are calculated by building a set containing all princ
 
 ## Batch requests
 
-The `AfterResourceChanged` impacted records event data of a batch request is split in order to build an history record per changes.
+The `ResourceChanged` impacted records event data of a batch request is split in order to build an history record per changes.
 
 ## Capability
 
-A capability called «history» reveals presence of plugin with the list of resources pattern configured to have such a feature.
+A capability called «history» reveals presence of plugin.
 
 ## History pruning
 
