@@ -8,7 +8,7 @@ What we want is to make sure only of the reviewer group can do it and that the e
 
 ## Collection status flow
 
-The collection status can take 4 values: `signed`, `rework`, `to-review`, `to-sign`
+The collection status can take 4 values: `signed`, `work-in-progress`, `to-review`, `to-sign`
 
 ![Collection flow](https://cloud.githubusercontent.com/assets/229453/16409692/24f1c8b4-3d1f-11e6-8b91-1e816f7e3d5b.png)
 
