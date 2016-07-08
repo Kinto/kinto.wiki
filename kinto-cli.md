@@ -6,7 +6,7 @@ Basically a CLI tool on top of kinto-http.
 
 ## Dream API
 
-    $ kinto login https://mykinto/v1 johndoe:12345
+    $ kinto login --server https://mykinto/v1 --auth johndoe:12345
     $ kinto buckets list
       - blog
       - geophoto
