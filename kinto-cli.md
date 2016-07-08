@@ -7,16 +7,22 @@ Basically a CLI tool on top of kinto-http.
 ## Dream API
 
     $ kinto login --server https://mykinto/v1 --auth johndoe:12345
-    $ kinto buckets list
+    $ kinto buckets
       - blog
       - geophoto
       - formbuilder
-    $ kinto buckets select 'blog'
-    OK
-    $ kinto collections list
-    > Collections for `blog`
+    $ kinto buckets select blog
+    > Working on /buckets/blog
+    $ kinto collections
+    > Collections for `/buckets/blog`
       - articles
       - comments
-    $ kinto groups list
-    > Groups for `blog`
+    $ kinto groups
+    > Groups for `/buckets/blog`
       - moderators
+    $ kinto collections select articles
+    > Working on /buckets/blog/collections/articles
+    $ kinto records
+    > Records for `/buckets/blog/collections/articles`
+      - abcd
+      - efgh
