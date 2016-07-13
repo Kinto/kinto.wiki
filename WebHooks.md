@@ -28,10 +28,11 @@ different endpoints (buckets, collections, records) and for different
 operations ("read", "write")
 
 ```
-> POST /notifications/webpush
+GET /notifications/webpush
+
 {
-  data: {
-    "pushURLs": ["https://push.mozilla.com/57325ff5-f07b-4816-86f6-8a614a9aa7db"],
+  data: [{
+    "subscription": {"endpoint":"https://updates.push.services.mozilla.com/push/v1/gAAAAABXhkuIG...DnyV8iUiX3lVm","keys":{"auth":"by64sz1qJT...xl_g","p256dh":"BGRz...AX6EiUPuDefoC4"}}
     "triggers": {
       "/buckets/blocklists/collections/*/records": ["write"],
     }
