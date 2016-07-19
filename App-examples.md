@@ -23,6 +23,7 @@ Applications
 * [Kinto Telegram Wall](https://github.com/leplatrem/kinto-telegram-wall). Publish media content on a Web page via a Telegram bot `kinto.py`  ([used at Mozlando](http://mozlando.notmyidea.org/))
 * [Kinto AMO blocklist](http://mozilla-services.github.io/amo-blocklist-ui/). Kinto-Admin in the context Mozilla Firefox blocklists `kinto-admin`
 * [A Kinto browser extension that help you to configure your kinto instance](https://github.com/Kinto/kinto-webextension)
+* [A scoreboard for a flappy-bird clone](https://github.com/leplatrem/kinto-demo-gamescores)
 
 ## Random ideas
 
