@@ -24,6 +24,7 @@ Applications
 * [Kinto AMO blocklist](http://mozilla-services.github.io/amo-blocklist-ui/). Kinto-Admin in the context Mozilla Firefox blocklists `kinto-admin`
 * [A Kinto browser extension that help you to configure your kinto instance](https://github.com/Kinto/kinto-webextension)
 * [A scoreboard for a flappy-bird clone](https://github.com/leplatrem/kinto-demo-gamescores) — [live demo](http://leplatrem.github.io/kinto-demo-gamescores/)
+* [Poll to track satisfaction over time](https://github.com/leplatrem/happiness) — [live demo](https://leplatrem.github.io/happiness/)
 
 ## Random ideas
 
