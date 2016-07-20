@@ -4,14 +4,14 @@ It will helps people to find the right one for their use case.
 
 ## Table of Contents
 
-  - [Kinto Attachments](#kinto-attachments)
+  - [Kinto Attachment](#kinto-attachment)
   - [Kinto Changes](#kinto-changes)
   - [Kinto Emailer](#kinto-emailer)
   - [Kinto Pusher](#kinto-pusher)
   - [Kinto Signer](#kinto-signer)
   - [Kinto WebPush](#kinto-webpush)
 
-## Kinto Attachments
+## Kinto Attachment
 
 [kinto-attachment](https://github.com/Kinto/kinto-attachment) let you add attachment capabilities to your collection.
 
