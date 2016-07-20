@@ -27,9 +27,15 @@ modification occurs. In order to do so, it can ask to be notified on
 different endpoints (buckets, collections, records) and for different
 operations ("read", "write")
 
+The notification endpoint is global for a user and all her notification rules are available here.
+
+### Get the user subscriptions list
+
 ```
 GET /notifications/webpush
+< Request <
 
+> Response >
 {
   data: [{
     "subscription": {"endpoint":"https://updates.push.services.mozilla.com/push/v1/gAAAAABXhkuIG...DnyV8iUiX3lVm","keys":{"auth":"by64sz1qJT...xl_g","p256dh":"BGRz...AX6EiUPuDefoC4"}}
@@ -40,4 +46,44 @@ GET /notifications/webpush
 }
 ```
 
-The notification endpoint is global for a user and all her notification rules are available here.
+### Add a new user subscription
+
+```
+POST /notifications/webpush
+< Request <
+{
+    "push": {"endpoint":"https://updates.push.services.mozilla.com/push/v1/gAAAAABXhkuIG...DnyV8iUiX3lVm","keys":{"auth":"by64sz1qJT...xl_g","p256dh":"BGRz...AX6EiUPuDefoC4"}}
+    "triggers": {
+      "/buckets/blocklists/collections/*/records": ["write"],
+    }
+  }
+
+> Response >
+{
+  data: {
+    "id": "a7546569-7583-4939-b9c9-71acb9321f82", 
+    "last_modified": 1469023718589,
+    "push": {"endpoint":"https://updates.push.services.mozilla.com/push/v1/gAAAAABXhkuIG...DnyV8iUiX3lVm","keys":{"auth":"by64sz1qJT...xl_g","p256dh":"BGRz...AX6EiUPuDefoC4"}}
+    "triggers": {
+      "/buckets/blocklists/collections/*/records": ["write"],
+    }
+  }
+}
+```
+
+### Delete an user subscription
+
+```
+DELETE /notifications/webpush/a7546569-7583-4939-b9c9-71acb9321f82
+< Request <
+
+> Response >
+{
+  data: {
+    "deleted": true, 
+    "id": "a7546569-7583-4939-b9c9-71acb9321f82", 
+    "last_modified": 1469023786584
+  }
+}
+```
+
