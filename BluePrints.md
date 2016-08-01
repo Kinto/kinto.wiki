@@ -5,3 +5,4 @@
 * [Signoff before collection signature](SignOff)
 * [History of changes](kinto-history)
 * [Kinto CLI](kinto-cli)
+* [Quotas](quotas)
