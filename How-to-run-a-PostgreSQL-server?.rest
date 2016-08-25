@@ -1,3 +1,5 @@
+!!! Beware that you need to have PostreSQL 9.4+ in order to have Kinto working. !!!
+
 Debian/Ubuntu
 -------------
 
