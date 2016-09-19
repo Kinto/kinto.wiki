@@ -8,7 +8,6 @@ Ordered by importance:
 - [Add a crypto layer in `kinto.js`](http://www.servicedenuages.fr/en/kinto-encryption-example)
 - Documentation / Onboarding / Persona Rails
 - Authorship on records
-- API to obtain history of changes
 
 ## #P2
 
@@ -21,10 +20,18 @@ Ordered by importance:
 
 - Document how to map from an email to a FxA id `kinto` (required for perms in kinto.js)
 - Handle permissions in kinto.js ``kinto.js``
-- Size quotas
 - Sync over WebRTC
 - Synchronise existing IndexedDB
 - Bridge between offline-first protocols on client side.
+
+----
+
+# 2016
+
+- ~~Kinto admin plugins~~
+- ~~Signing workflows~~
+- ~~Size quotas~~
+- ~~API to obtain history of changes~~
 
 ----
 
