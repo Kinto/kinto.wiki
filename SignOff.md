@@ -10,7 +10,7 @@ What we want is to make sure only of the reviewer group can do it and that the e
 
 The collection status can take 4 values: `signed`, `work-in-progress`, `to-review`, `to-sign`
 
-![Collection flow](https://cloud.githubusercontent.com/assets/229453/16409692/24f1c8b4-3d1f-11e6-8b91-1e816f7e3d5b.png)
+![Collection flow](https://cloud.githubusercontent.com/assets/229453/19643301/ee778e0e-99e9-11e6-8395-2238c24b479e.png)
 
 - Only the kinto-signer can set the status to `signed`
 - Anyone who can update or create records in the collection will automatically set the collection status to work-in-progress
