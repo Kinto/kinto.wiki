@@ -26,8 +26,16 @@ Ordered by importance:
 
 ----
 
+# 2017
+
+- Partial collection signing / sync
+- Scaling production
+
+----
+
 # 2016
 
+- Hounour backoff / retry-header in clients
 - ~~Kinto admin plugins~~
 - ~~Signing workflows~~
 - ~~Size quotas~~
