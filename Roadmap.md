@@ -97,13 +97,19 @@ Ordered by importance:
 ## #3 **✓**
 
 - ~~Size quotas `plugin` `kinto`~~
-- [Notifications by email](https://github.com/Kinto/kinto-emailer) `plugin` `kinto`
-- WebPush integration `plugin` `kinto`
 - ~~Permissions in `kinto-admin`~~
 - ~~History / review changes `kinto-admin`~~
 - ~~Plugin system for `kinto-admin`~~
-- Move Gecko storage adapter to mercurial `kinto.js`
+- ~~Move Gecko storage adapter to mercurial `kinto.js`~~
 - ~~Attachments helpers `kinto-http.js`~~
+
+## #4
+
+- [Notifications by email](https://github.com/Kinto/kinto-emailer) `plugin` `kinto`
+- WebPush integration `plugin` `kinto`
+- Handle Backoff headers on client side
+- Have a plan for sharding
+- Have a plan for partial collection signatures
 
 # Protocol v2
 
