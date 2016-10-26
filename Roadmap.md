@@ -7,7 +7,6 @@ Ordered by importance:
 - [Have a unique home for the ecosystem `kinto` `community`](http://www.kinto-storage.org/)
 - [Add a crypto layer in `kinto.js`](http://www.servicedenuages.fr/en/kinto-encryption-example)
 - Documentation / Onboarding / Persona Rails
-- Authorship on records
 
 ## #P2
 
@@ -40,6 +39,7 @@ Ordered by importance:
 - ~~Signing workflows~~
 - ~~Size quotas~~
 - ~~API to obtain history of changes~~
+- → Authorship on records (via history)
 
 ----
 
