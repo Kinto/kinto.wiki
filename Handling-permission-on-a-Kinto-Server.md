@@ -6,3 +6,42 @@ In order to make it easier and to avoid making mistake we decided to have mainta
 
 ## YAML File Structure
 
+```
+bucket1:
+  permissions:
+    write:
+      - principal1
+      - principal2
+      - /buckets/bucket1/groups/group1
+    read:
+      - principal1
+      - principal2
+  collections:
+    collection1:
+      permissions:
+        write:
+          - /buckets/bucket2/groups/group1
+  groups:
+    group1:
+      - principal1
+      - principal2
+
+bucket2:
+  permissions:
+    write:
+      - principal1
+      - principal2
+      - /buckets/bucket2/groups/group1
+    read:
+      - principal1
+      - principal2
+  collections:
+    collection1:
+      permissions:
+        write:
+          - /buckets/bucket2/groups/group1
+  groups:
+    group1:
+      - principal1
+      - principal2
+```
