@@ -18,6 +18,8 @@ bucket1:
       - principal2
   collections:
     collection1:
+      data:
+        schema: file://./collection1_schema.json
       permissions:
         write:
           - /buckets/bucket2/groups/group1
