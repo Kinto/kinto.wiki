@@ -6,3 +6,4 @@
 * [History of changes](kinto-history)
 * [Kinto CLI](kinto-cli)
 * [Quotas](quotas)
+* [Setup permission from a file](Handling-permission-on-a-Kinto-Server)
