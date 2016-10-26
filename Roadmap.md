@@ -27,51 +27,12 @@ Ordered by importance:
 
 # 2017
 
+## #1
+
 - Partial collection signing / sync
 - Scaling production
 
 ----
-
-# 2016
-
-- Hounour backoff / retry-header in clients
-- ~~Kinto admin plugins~~
-- ~~Signing workflows~~
-- ~~Size quotas~~
-- ~~API to obtain history of changes~~
-- → Authorship on records (via history)
-
-----
-
-# 2015 
-## #1 **✓**
-- ~~Rename cliquetis to kinto.js `kinto.js`~~
-- ~~Implicit creation of collections in personal buckets `kinto`~~
-- ~~fix compatibility with kinto `kinto.js` `kinto`~~
-- ~~Add default user buckets `kinto`~~
-
-## #2 **✓**
-- ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
-- ~~Have a python client `kinto.py` `payments`~~
-- ~~create a cliquet backend for sync `cliquet` `sync`~~
-- ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
-- ~~Add pagination + batch limit on the client + server~~ `kinto` `kinto.js`
-
-## #3 **✓**
-- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
-- ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
-- ~~Add schema validation ``kinto``~~
-- ~~Permissions on records + GET collection `cliquet` `payments`~~
-- ~~Allow storing data on collections `go faster` `kinto`~~
-- ~~Modify collection attributes `kinto.js` `AMO`~~
-
-## #4 **✓**
-
-- ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
-- ~~kinto web admin console `kwac`~~
-- ~~file attachments~~
-- ~~formbuilder (lib)~~
-
 
 # 2016
 
@@ -107,9 +68,39 @@ Ordered by importance:
 
 - [Notifications by email](https://github.com/Kinto/kinto-emailer) `plugin` `kinto`
 - WebPush integration `plugin` `kinto`
-- Handle Backoff headers on client side
-- Have a plan for sharding
-- Have a plan for partial collection signatures
+- Honour Backoff and Retry After headers on client side
+- → Authorship on records (via history)
+
+----
+
+# 2015 
+## #1 **✓**
+- ~~Rename cliquetis to kinto.js `kinto.js`~~
+- ~~Implicit creation of collections in personal buckets `kinto`~~
+- ~~fix compatibility with kinto `kinto.js` `kinto`~~
+- ~~Add default user buckets `kinto`~~
+
+## #2 **✓**
+- ~~Add service to service authentication `kinto` `kinto.py` (basic auth works)~~
+- ~~Have a python client `kinto.py` `payments`~~
+- ~~create a cliquet backend for sync `cliquet` `sync`~~
+- ~~handle conflict/validation errors (on uniqueness for batch) `kinto.js`~~
+- ~~Add pagination + batch limit on the client + server~~ `kinto` `kinto.js`
+
+## #3 **✓**
+- ~~write demonstration applications (kept for firefox os) `kinto` `community`~~
+- ~~improve documentation and tutorials `kinto` `cliquet` `community`~~
+- ~~Add schema validation ``kinto``~~
+- ~~Permissions on records + GET collection `cliquet` `payments`~~
+- ~~Allow storing data on collections `go faster` `kinto`~~
+- ~~Modify collection attributes `kinto.js` `AMO`~~
+
+## #4 **✓**
+
+- ~~Notifications ``kinto`` ``sync`` ``go faster`` `browser.html`~~
+- ~~kinto web admin console `kwac`~~
+- ~~file attachments~~
+- ~~formbuilder (lib)~~
 
 # Protocol v2
 
