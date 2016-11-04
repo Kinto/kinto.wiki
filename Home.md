@@ -10,3 +10,4 @@ You want something to work on, have a look at our easy-picks, either per project
 * [kinto-signer](https://github.com/Kinto/kinto-signer/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy-pick)
 * [kinto-changes](https://github.com/Kinto/kinto-changes/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy-pick)
 * [kinto-attachment](https://github.com/Kinto/kinto-attachment/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy-pick)
+* [kinto-wizard](https://github.com/Kinto/kinto-wizard/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy-pick)
