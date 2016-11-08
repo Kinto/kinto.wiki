@@ -7,3 +7,4 @@
 * [Kinto CLI](kinto-cli)
 * [Quotas](quotas)
 * [Setup permission from a file](Handling-permission-on-a-Kinto-Server)
+* [Partial collection signature](Partial-Collection-Signature)
