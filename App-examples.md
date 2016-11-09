@@ -10,7 +10,7 @@ Demos
 
 Tutorials
 
-* [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example)
+* [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example) - [repo](https://github.com/michielbdejong/kinto-encryption-example)
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](https://kinto.github.io/kinto-react-boilerplate/)
 
 Applications
@@ -27,7 +27,18 @@ Proofs of concept
 * [A browser extension to configure the location of your kinto instance](https://github.com/Kinto/kinto-webextension)
 * [Kinto+Kept](https://github.com/spiral-project/kinto-kept) — [live demo](https://spiral-project.github.io/kinto-kept/) `kinto.js` `redux`
 * [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](https://natim.github.io/kinto-demo-todomvc/) `offline`
+* [Tombino](https://github.com/Natim/kinto-trombino) - [live demo](https://natim.github.io/kinto-trombino/)
+* https://github.com/therealadam/kinto-sketch
+* https://github.com/enguerran/expressnote
+* https://github.com/enguerran/kinto.js.d.ts
+* https://github.com/axelerator/kinto-elm
 
+## Tools
+
+* https://github.com/mozilla-services/ailoads-kinto
+* https://github.com/chartjes/kinto-loadtests
+* https://github.com/mozilla-services/l10n2kinto
+* 
 
 ## Random ideas
 
