@@ -12,7 +12,6 @@ Tutorials
 
 * [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example)
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](http://kinto.github.io/kinto-react-boilerplate/)
-* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/) `offline`
 
 Applications
 
@@ -26,6 +25,7 @@ Applications
 Proofs of concept
 
 * [A browser extension to configure the location of your kinto instance](https://github.com/Kinto/kinto-webextension)
+* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/) `offline`
 
 
 ## Random ideas
