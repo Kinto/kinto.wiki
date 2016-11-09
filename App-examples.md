@@ -33,7 +33,6 @@ Proofs of concept
 
 - Gifts wishlist, where you can reserve ideas to avoid duplicate presents
 - [I really hate money](https://github.com/almet/ireallyhatemoney)
-- [Porting Kept to Kinto.js](https://github.com/n1k0/kept)
 - Game levels of [Guessign](https://github.com/leplatrem/guessign/)
 - A Kanban Board
 - A book of recipes for the season
