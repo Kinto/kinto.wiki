@@ -1,7 +1,6 @@
 Demos
 
 * [Kinto.js offline synchronization demo](https://github.com/Kinto/kinto.js) — [live demo](http://kinto.github.io/kinto.js/) `offline`
-* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/) `offline`
 * [Kinto + Leaflet](https://github.com/leplatrem/kinto-demo-leaflet) — [live demo](http://leplatrem.github.io/kinto-demo-leaflet/) `vanilla js`
 * [Kinto.js + Leaflet + Service Workers](https://github.com/leplatrem/kinto-offline-leaflet) — [live demo](http://leplatrem.github.io/kinto-offline-leaflet/) `offline` `service-workers` `kinto.js`
 * [Kinto live sync](https://github.com/Kinto/kinto-pusher) — [live demo](http://kinto.github.io/kinto-pusher/) `push notifications` `kinto-http.js` 
@@ -13,6 +12,7 @@ Tutorials
 
 * [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example)
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](http://kinto.github.io/kinto-react-boilerplate/)
+* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/) `offline`
 
 Applications
 
