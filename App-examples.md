@@ -1,17 +1,17 @@
 Demos
 
-* [Kinto.js offline synchronization demo](https://github.com/Kinto/kinto.js) — [live demo](http://kinto.github.io/kinto.js/) `offline`
-* [Kinto + Leaflet](https://github.com/leplatrem/kinto-demo-leaflet) — [live demo](http://leplatrem.github.io/kinto-demo-leaflet/) `vanilla js`
-* [Kinto.js + Leaflet + Service Workers](https://github.com/leplatrem/kinto-offline-leaflet) — [live demo](http://leplatrem.github.io/kinto-offline-leaflet/) `offline` `service-workers` `kinto.js`
-* [Kinto live sync](https://github.com/Kinto/kinto-pusher) — [live demo](http://kinto.github.io/kinto-pusher/) `push notifications` `kinto-http.js` 
-* [Kinto.js + fullCalendar + live sync](https://github.com/leplatrem/kinto-demo-calendar/) — [live demo](http://leplatrem.github.io/kinto-demo-calendar/)  `push notifications`  `firefox-accounts` `kinto.js`
-* [Kinto file attachments](https://github.com/Kinto/kinto-attachment/) — [live demo](http://kinto.github.io/kinto-attachment) `kinto-attachment` `plugin`
-* [A scoreboard for a flappy-bird clone](https://github.com/leplatrem/kinto-demo-gamescores) — [live demo](http://leplatrem.github.io/kinto-demo-gamescores/) `kinto-http.js`
+* [Kinto.js offline synchronization demo](https://github.com/Kinto/kinto.js) — [live demo](https://kinto.github.io/kinto.js/) `offline`
+* [Kinto + Leaflet](https://github.com/leplatrem/kinto-demo-leaflet) — [live demo](https://leplatrem.github.io/kinto-demo-leaflet/) `vanilla js`
+* [Kinto.js + Leaflet + Service Workers](https://github.com/leplatrem/kinto-offline-leaflet) — [live demo](https://leplatrem.github.io/kinto-offline-leaflet/) `offline` `service-workers` `kinto.js`
+* [Kinto live sync](https://github.com/Kinto/kinto-pusher) — [live demo](https://kinto.github.io/kinto-pusher/) `push notifications` `kinto-http.js` 
+* [Kinto.js + fullCalendar + live sync](https://github.com/leplatrem/kinto-demo-calendar/) — [live demo](https://leplatrem.github.io/kinto-demo-calendar/)  `push notifications`  `firefox-accounts` `kinto.js`
+* [Kinto file attachments](https://github.com/Kinto/kinto-attachment/) — [live demo](https://kinto.github.io/kinto-attachment) `kinto-attachment` `plugin`
+* [A scoreboard for a flappy-bird clone](https://github.com/leplatrem/kinto-demo-gamescores) — [live demo](https://leplatrem.github.io/kinto-demo-gamescores/) `kinto-http.js`
 
 Tutorials
 
 * [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example)
-* [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](http://kinto.github.io/kinto-react-boilerplate/)
+* [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](https://kinto.github.io/kinto-react-boilerplate/)
 
 Applications
 
@@ -26,7 +26,7 @@ Proofs of concept
 
 * [A browser extension to configure the location of your kinto instance](https://github.com/Kinto/kinto-webextension)
 * [Kinto+Kept](https://github.com/spiral-project/kinto-kept) — [live demo](https://spiral-project.github.io/kinto-kept/) `kinto.js` `redux`
-* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](http://natim.github.io/kinto-demo-todomvc/) `offline`
+* [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](https://natim.github.io/kinto-demo-todomvc/) `offline`
 
 
 ## Random ideas
