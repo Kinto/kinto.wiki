@@ -45,16 +45,28 @@ OS X
 
 Assuming `brew <http://brew.sh/>`_ is installed:
 
-::
-
     brew update
     brew install postgresql
 
 Create the initial database:
 
-::
-
     initdb /usr/local/var/postgres
+
+Start the database server:
+
+    pg_ctl -D /usr/local/var/postgres -l logfile start
+
+Create the user 'postgres' with super user privileges:
+
+    createuser --superuser=postgres
+
+Create the test data base:
+
+    createdb --owner=postgres testdb
+
+You can now start the kinto server and run the tests. After the tests have run, stop the postgres server:  
+
+    pg_ctl -D /usr/local/var/postgres stop
 
 
 Using Docker
