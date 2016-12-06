@@ -1,9 +1,8 @@
 !!! Beware that you need to have PostreSQL 9.4+ in order to have Kinto working. !!!
 
-Debian/Ubuntu
--------------
+## Debian/Ubuntu
 
-In Ubuntu/Debian based::
+In Ubuntu/Debian based:
 
 
 You need to add the latest PostgreSQL repository for the latest version, otherwise It will install PostgreSQL 9.3. This is for trusty version
@@ -36,8 +35,7 @@ You will be asked which backend you would like to use:
 
 select either 1 or 2 and click enter.In this case we are supposed to use postgresql so select 1 and click enter.
 
-OS X
-----
+## OS X
 
 Assuming [brew](http://brew.sh/) is installed:
 
@@ -65,10 +63,9 @@ You can now start the kinto server and run the tests. After the tests have run, 
     pg_ctl -D /usr/local/var/postgres stop
 
 
-Using Docker
-------------
+## Using Docker
 
-Install `Docker <https://docker.com/>`_:
+Install [Docker](https://docker.com/):
 
 On Ubuntu you can do:
 
@@ -86,8 +83,6 @@ Tag and save the current state with::
 In the future, run the tagged version of the container
 
     kintodb=$(sudo docker run -e POSTGRES_PASSWORD=postgres -d -p 5432:5432 kinto-db)
-
-    ...
-
+    # ... Use it!
     sudo docker stop $kintodb
 
