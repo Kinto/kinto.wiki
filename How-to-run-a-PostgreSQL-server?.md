@@ -39,7 +39,7 @@ select either 1 or 2 and click enter.In this case we are supposed to use postgre
 OS X
 ----
 
-Assuming `brew <http://brew.sh/>`_ is installed:
+Assuming [brew](http://brew.sh/) is installed:
 
     brew update
     brew install postgresql
