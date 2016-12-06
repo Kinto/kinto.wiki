@@ -7,9 +7,7 @@ In Ubuntu/Debian based::
 
 
 You need to add the latest PostgreSQL repository for the latest version, otherwise It will install PostgreSQL 9.3. This is for trusty version
-
-:: 
-    
+   
     sudo add-apt-repository "deb https://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main"
     
 Update and Install PostgreSQL 9.4:
@@ -20,13 +18,11 @@ Update and Install PostgreSQL 9.4:
 By default, the ``postgres`` user has no password and can hence only connect
 if ran by the ``postgres`` system user. The following command will assign it:
 
-::
-
     sudo -u postgres psql -c "ALTER USER postgres PASSWORD 'postgres';"
     sudo -u postgres psql -c "CREATE DATABASE testdb;"
     sudo -u postgres psql -c "ALTER DATABASE testdb SET TIMEZONE TO 'UTC';"
 
-Start ::
+Start
 
      sudo service postgresql start
 
@@ -76,13 +72,9 @@ Install `Docker <https://docker.com/>`_:
 
 On Ubuntu you can do:
 
-::
-
     sudo apt-get install docker.io
 
 Run the official PostgreSQL container locally:
-
-::
 
     postgres=$(sudo docker run -e POSTGRES_PASSWORD=postgres -d -p 5432:5432 postgres)
 
@@ -91,7 +83,7 @@ Tag and save the current state with::
     sudo docker commit $postgres kinto-db
 
 
-In the future, run the tagged version of the container ::
+In the future, run the tagged version of the container
 
     kintodb=$(sudo docker run -e POSTGRES_PASSWORD=postgres -d -p 5432:5432 kinto-db)
 
