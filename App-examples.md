@@ -21,6 +21,7 @@ Applications
 * [Localized photo map](https://github.com/almet/kinto-geophotos/) — [live demo](http://almet.github.io/kinto-geophotos/)
 * [Kinto Telegram Wall](https://github.com/leplatrem/kinto-telegram-wall). Publish media content on a Web page via a Telegram bot `kinto.py`  ([used at Mozlando](http://mozlando.notmyidea.org/))
 * [Poll to track satisfaction over time](https://github.com/leplatrem/happiness) — [live demo](https://leplatrem.github.io/happiness/)
+* http://processeer.io
 
 Proofs of concept
 
