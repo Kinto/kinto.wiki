@@ -8,4 +8,4 @@
 * [Quotas](quotas)
 * [Setup permission from a file](Handling-permission-on-a-Kinto-Server)
 * [Partial collection signature](Partial-Collection-Signature)
-* [SMS Notifications](SMS Notifications)
+* [Account invitations by SMS and email notifications](Account-invitations-by-SMS-and-email-notifications)
