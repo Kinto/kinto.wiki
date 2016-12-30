@@ -1,5 +1,5 @@
-The Docker version on Jessie is 1.6.2 and there is no docker-compose package.
-I didn't bother installing docker-compose manually (if it's working with this version).
+The Docker version on Jessie is 1.12.5 but there is no docker-compose package nor docker-compose-Linux-arm* release.
+I didn't bother installing docker-compose manually.
 
 I run Kinto in a container behind an nginx SSL endpoint and reverse proxy.
 
@@ -7,14 +7,14 @@ I run Kinto in a container behind an nginx SSL endpoint and reverse proxy.
 
 An armhf PostgreSQL image already exists :
 ```
-$ docker run -e "POSTGRES_USER=postgres" -e "POSTGRES_PASSWORD=postgres"  --name kinto_db armhfbuild/postgres@9.4.6
+$ docker run -e "POSTGRES_USER=postgres" -e "POSTGRES_PASSWORD=postgres"  --name kinto_db armhfbuild/postgres:9.4.6
 ```
 
 I've rebuilt an armhf kinto image by switching the base image in the [Dockerfile](https://github.com/Kinto/kinto/blob/master/Dockerfile#L2):
 ```
 $ git clone https://github.com/Kinto/kinto.git
 $ cd kinto
-$ sed -i s,debian:sid/armhf,debian:sid, Dockerfile
+$ sed -i s,debian:sid,armhfbuild/debian:sid, Dockerfile
 $ docker build -t croco/kinto:latest .
 ```
 
