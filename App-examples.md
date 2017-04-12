@@ -28,7 +28,7 @@ Proofs of concept
 * [A browser extension to configure the location of your kinto instance](https://github.com/Kinto/kinto-webextension)
 * [Kinto+Kept](https://github.com/spiral-project/kinto-kept) — [live demo](https://spiral-project.github.io/kinto-kept/) `kinto.js` `redux`
 * [Kinto.js TodoMVC](https://github.com/natim/kinto-demo-todomvc/) — [live demo](https://natim.github.io/kinto-demo-todomvc/) `offline`
-* [Tombino](https://github.com/Natim/kinto-trombino) - [live demo](https://natim.github.io/kinto-trombino/)
+* [Trombino](https://github.com/Natim/kinto-trombino) - [live demo](https://natim.github.io/kinto-trombino/)
 * https://github.com/therealadam/kinto-sketch
 * https://github.com/enguerran/expressnote
 * https://github.com/enguerran/kinto.js.d.ts
