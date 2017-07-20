@@ -4,15 +4,10 @@
 
 In Ubuntu/Debian based:
 
-
-You need to add the latest PostgreSQL repository for the latest version, otherwise It will install PostgreSQL 9.3. This is for trusty version
-   
-    sudo add-apt-repository "deb https://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main"
-    
-Update and Install PostgreSQL 9.4:
+Update and Install PostgreSQL 9.5:
     
     sudo apt-get update
-    sudo apt-get install postgresql-9.4
+    sudo apt-get install postgresql-9.5
 
 By default, the ``postgres`` user has no password and can hence only connect
 if ran by the ``postgres`` system user. The following command will assign it:
