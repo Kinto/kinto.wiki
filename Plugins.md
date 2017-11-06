@@ -9,6 +9,7 @@ It will helps people to find the right one for their use case.
   - [Kinto Emailer](#kinto-emailer)
   - [Kinto Pusher](#kinto-pusher)
   - [Kinto Signer](#kinto-signer)
+  - [Kinto Trello](#kinto-trello)
   - [Kinto WebPush](#kinto-webpush)
 
 ## Kinto Attachment
@@ -44,6 +45,10 @@ You can then create a batch request to get changes for all collections that you 
 ## Kinto Emailer
 
 [kinto-emailer](https://github.com/Kinto/kinto-emailer) let you send email notification on collection changes. You can define at email template at the bucket level and then activate the collection that will be able to send email in the config.
+
+## Kinto Trello
+
+[kinto-trello](https://github.com/francois2metz/kinto-trello) add a new authentication policy against Trello.
 
 ## Kinto WebPush
 
