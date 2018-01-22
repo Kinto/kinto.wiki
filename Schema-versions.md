@@ -1,0 +1,3 @@
+Due to https://github.com/Kinto/kinto/issues/1460, if you have ever "flushed" your Kinto server, you probably broke migration. Starting in Kinto 8.1.2, we start to log a very verbose error message when we detect a flushed server. However, part of the error recovery procedure we follow is to insert our best guess about what the schema version is, so you will probably only ever see this message once. However, if our guess was wrong, migration will fail and/or most queries will break.
+
+This wiki page is meant to help you figure out what happened and how to recover.
