@@ -17,7 +17,7 @@ The `Hawk-Session-Token` is a random string of 32 bytes rendered as hexadecimal 
 
     Hawk-Session-Token: 47d5616e561443e79d0db605771db46234a984629a6e681059b76657f790583b
 
-You can retrieve this string if the `account` and the `hawk` plugins are enabled by calling the `POST /accounts/(user_id)/hawk-sessions` endpoint:
+You can retrieve this string for your user on a Kinto serve, if the `account` and the `hawk` plugins are enabled by calling the `POST /accounts/(user_id)/hawk-sessions` endpoint:
 
     $ http POST https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions -v
     POST /v1/accounts/userID/hawk-sessions HTTP/1.1
