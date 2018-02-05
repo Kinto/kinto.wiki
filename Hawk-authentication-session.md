@@ -8,6 +8,17 @@ This is especially useful in games where you don't want users to publish fake sc
 
 ## Hawk credentials management
 
+### What are Hawk credentials?
+
+Hawk credentials looks like a record with the following keys:
+
+    {
+       'id': 'hawk-id',
+       'key': 'hawk-secret',
+       'algorithm': 'sha256',
+   }
+
+
 ### How do I retrieve my Hawk credentials?
 
 The credentials should never be transmitted in clear through the network.
@@ -40,9 +51,9 @@ In order to get the hawk credentials to use on the client you will need to:
    Credentials:
 
         credentials = {
-            'id': keyMaterial[0:32]
-            'key': keyMaterial[32:64]
-            'algorithm': 'sha256'
+            'id': keyMaterial[0:32],
+            'key': keyMaterial[32:64],
+            'algorithm': 'sha256',
         }
 
 If you are writing a client, you might find these resources useful:
