@@ -21,8 +21,9 @@ Hawk credentials looks like a record with the following keys:
 
 ### How do I retrieve my Hawk credentials?
 
-The credentials should never be transmitted in clear through the network.
-In order for this to happen we use the `Hawk-Session-Token` header.
+Because we don't want people to be able to read the credentials in clear through the network we use a mechanism to share them between the server and the client.
+
+For this to happen we use the `Hawk-Session-Token` header.
 
 The `Hawk-Session-Token` is a random string of 32 bytes rendered as hexadecimal characters:
 
