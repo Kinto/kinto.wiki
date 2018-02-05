@@ -1,6 +1,6 @@
 ## What is Hawk and when do I need it?
 
-Hawk is an authentication mecanism famous because of it replay attack protection.
+Hawk is an authentication mechanism, famous because of its replay attack protection.
 
 It is a way to prevent users to temper the request content or to replay the same request multiple times.
 
