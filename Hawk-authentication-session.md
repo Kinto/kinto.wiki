@@ -27,17 +27,6 @@ You can retrieve this string for your user on a Kinto server, if the `account` a
     HTTP/1.1 201 Created
     Hawk-Session-Token: 47d5616e561443e79d0db605771db46234a984629a6e681059b76657f790583b
 
-### How do I remove all of my Hawk credentials?
-
-You can remove all current sessions to your account by calling  `DELETE /accounts/(user_id)/hawk-sessions`
-
-    $ http DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions -v
-    DELETE /v1/accounts/userID/hawk-sessions HTTP/1.1
-    Host: kinto.dev.mozaws.net
-
-
-    HTTP/1.1 204 No Content
-
 ## How do I use the Hawk-Session-ID to authenticate with Hawk?
 
 In order to get the hawk credentials to use on the client you will need to:
@@ -61,15 +50,26 @@ If you are writing a client, you might find these resources useful:
 - With JavaScript: https://dxr.mozilla.org/mozilla-central/source/services/common/hawkrequest.js#127,128-144 & https://github.com/mozilla-services/express-hawkauth/blob/master/lib/token.js
 - With Python: https://github.com/mozilla-services/requests-hawk/blob/master/requests_hawk/__init__.py#L51-L59
 
+### How do I remove all of my Hawk credentials?
+
+You can remove all current sessions to your account by calling  `DELETE /accounts/(user_id)/hawk-sessions`
+
+    $ http DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions -v
+    DELETE /v1/accounts/userID/hawk-sessions HTTP/1.1
+    Host: kinto.dev.mozaws.net
+
+
+    HTTP/1.1 204 No Content
+
 ## Hawk Session expiry
 
-It is possible to define the `hawk_session.ttl_seconds` configuration:
+It is possible to define the `hawk_session.ttl_seconds` in the Kinto server configuration:
 
     kinto.hawk_session.ttl_seconds = 86400  # 24 hours in seconds 
 
-Its value default to 24 hours in seconds (86400)
+Its value defaults to 24 hours in seconds (86400)
 
-Each time the hawk session is used we extend the session ttl for ttl_seconds more, so that the hawk session keep being valid as long as it is used. With the default settings, users will have to reconnect after they stop to use their session for 24h.
+Each time the Hawk session is used, we delay the session expiration for `ttl_seconds` more, so that the Hawk session keeps being valid as long as it is used. With the default settings, users will have to reconnect after they stop to use their session for 24h.
 
 It is possible to disconnect all session by removing all of them using `DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions`
 
