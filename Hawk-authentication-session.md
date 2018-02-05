@@ -41,19 +41,24 @@ You can retrieve this string for your user on a Kinto server, if the `account` a
 
 ## How do I use the Hawk-Session-ID to authenticate with Hawk?
 
-In order to get the hawk credentials from the `Hawk-Session-Token` for the client to use them you will need to:
+In order to get the hawk credentials from the `Hawk-Session-Token` for the client to use them you will need to use the HKDF derivation function with the following parameters:
 
-1. Do an HKDF derivation on the given Hawk-Session-ID. With the following parameters:
+ - **secret**: The `Hawk-Session-Token` value
+ - **salt**: '' (Empty string)
+ - **info**: 'identity.mozilla.com/picl/v1/sessionToken'
+ - **length**: 64 (2*32) The first 32 bytes for the ID, The last 32 bytes for the Key
+
+1. Do an [HKDF derivation](https://en.wikipedia.org/wiki/HKDF) on the given Hawk-Session-ID. With the following parameters:
 
         key_material = HKDF(hawk_session, "", 'identity.mozilla.com/picl/v1/sessionToken', 32*2)
 
-2. The key material you’ll get out of the HKDF need to be separated into two parts, the first 32 hex characters are the Hawk ID, and the next 32 ones are the Hawk key.
+2. The key material you’ll get out of the HKDF need to be separated into two parts, the first 32 bytes are the Hawk ID, and the next 32 ones are the Hawk key.
 
    Credentials:
 
         credentials = {
-            'id': keyMaterial[0:32],
-            'key': keyMaterial[32:64],
+            'id': codecs.encode(keyMaterial[0:32], 'hex_codec'),
+            'key': codecs.encode(keyMaterial[32:64], 'hex_codec'),
             'algorithm': 'sha256',
         }
 
