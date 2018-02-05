@@ -58,5 +58,5 @@ In order to get the hawk credentials to use on the client you will need to:
 
 If you are writing a client, you might find these resources useful:
 
-- With javascript: https://mxr.mozilla.org/mozilla-central/source/services/fxaccounts/FxAccountsClient.jsm#309 & https://github.com/mozilla/gecko-projects/blob/elm/browser/components/loop/content/shared/libs/token.js#L55-L77
-- With python: https://github.com/mozilla-services/loop-server/blob/master/loadtests/loadtest.py#L99-L122
+- With JavaScript: https://dxr.mozilla.org/mozilla-central/source/services/common/hawkrequest.js#127,128-144 & https://github.com/mozilla-services/express-hawkauth/blob/master/lib/token.js
+- With Python: https://github.com/mozilla-services/requests-hawk/blob/master/requests_hawk/__init__.py#L51-L59
