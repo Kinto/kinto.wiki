@@ -16,7 +16,7 @@ Hawk credentials looks like a record with the following keys:
        'id': 'hawk-id',
        'key': 'hawk-secret',
        'algorithm': 'sha256',
-   }
+    }
 
 
 ### How do I retrieve my Hawk credentials?
