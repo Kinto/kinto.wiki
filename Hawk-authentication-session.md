@@ -41,9 +41,9 @@ You can retrieve this string for your user on a Kinto server, if the `account` a
 
 ## How do I use the Hawk-Session-ID to authenticate with Hawk?
 
-In order to get the hawk credentials to use on the client you will need to:
+In order to get the hawk credentials from the `Hawk-Session-Token` for the client to use them you will need to:
 
-1. Do an HKDF derivation on the given Hawk-Session-ID. You’ll need to use the following parameters:
+1. Do an HKDF derivation on the given Hawk-Session-ID. With the following parameters:
 
         key_material = HKDF(hawk_session, "", 'identity.mozilla.com/picl/v1/sessionToken', 32*2)
 
