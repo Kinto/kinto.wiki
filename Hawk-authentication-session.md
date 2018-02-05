@@ -60,3 +60,17 @@ If you are writing a client, you might find these resources useful:
 
 - With JavaScript: https://dxr.mozilla.org/mozilla-central/source/services/common/hawkrequest.js#127,128-144 & https://github.com/mozilla-services/express-hawkauth/blob/master/lib/token.js
 - With Python: https://github.com/mozilla-services/requests-hawk/blob/master/requests_hawk/__init__.py#L51-L59
+
+## Hawk Session expiry
+
+It is possible to define the `hawk_session.ttl_seconds` configuration:
+
+    kinto.hawk_session.ttl_seconds = 86400  # 24 hours in seconds 
+
+Its value default to 24 hours in seconds (86400)
+
+Each time the hawk session is used we extend the session ttl for ttl_seconds more, so that the hawk session keep being valid as long as it is used. With the default settings, users will have to reconnect after they stop to use their session for 24h.
+
+It is possible to disconnect all session by removing all of them using `DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions`
+
+It is possible to disconnect the current session by using it and calling `DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions/current`
