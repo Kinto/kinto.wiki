@@ -2,7 +2,7 @@
 
 Hawk is an authentication mechanism, famous because of its replay attack protection.
 
-It is a way to prevent users to temper the request content or to replay the same request multiple times.
+It is a way to prevent users to tamper with request content or to replay the same request multiple times.
 
 This is especially useful in games where you don't want users to publish fake scores or if you call costly API's (send SMS, trigger a costly lambda job, etc)
 
