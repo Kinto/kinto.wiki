@@ -69,9 +69,10 @@ If you are writing a client, you might find these resources useful:
 
 ### How do I remove all of my Hawk credentials?
 
-You can remove all current sessions to your account by calling  `DELETE /accounts/(user_id)/hawk-sessions`
+You can remove all current sessions to your account by calling  `DELETE /accounts/(user_id)/hawk-sessions`.  This endpoint requires HAWK authentication.
 
     $ http DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions -v
+    Authorization: Hawk id="...", ts="...", nonce="...", mac="..."
     DELETE /v1/accounts/userID/hawk-sessions HTTP/1.1
     Host: kinto.dev.mozaws.net
 
