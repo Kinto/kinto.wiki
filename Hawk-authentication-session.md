@@ -92,3 +92,5 @@ Each time the Hawk session is used, we delay the session expiration for `ttl_sec
 It is possible to disconnect all session by removing all of them using `DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions`
 
 It is possible to disconnect the current session by using it and calling `DELETE https://kinto.dev.mozaws.net/v1/accounts/userID/hawk-sessions/current`
+
+Requests to remove sessions require HAWK authentication.
