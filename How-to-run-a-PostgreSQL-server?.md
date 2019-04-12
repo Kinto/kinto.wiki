@@ -1,4 +1,4 @@
-!!! Beware that you need to have PostreSQL 9.4+ in order to have Kinto working. !!!
+**Note**: you need to have PostgreSQL 9.4+ in order to get Kinto working! Check which version of PostgreSQL you have by running `postgres --version`. 
 
 ## Debian/Ubuntu
 
@@ -30,7 +30,7 @@ You will be asked which backend you would like to use:
 
 select either 1 or 2 and click enter.In this case we are supposed to use postgresql so select 1 and click enter.
 
-## OS X
+## MacOS
 
 Assuming [brew](http://brew.sh/) is installed:
 
