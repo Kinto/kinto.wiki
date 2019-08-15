@@ -1,1 +1,1 @@
-Join us on [irc.freenode.net #kinto](https://kiwiirc.com/client/irc.freenode.net/?#kinto) or on the [Slack Channel](http://slack.kinto-storage.org/) if you need any information. 
+Join us on [irc.freenode.net #kinto](https://kiwiirc.com/client/irc.freenode.net/?#kinto) or on our [Slack Workspace](https://slack.kinto-storage.org/) for more info.
