@@ -1,4 +1,4 @@
-# Demos
+## General
 
 * [Kinto.js offline synchronization demo](https://github.com/Kinto/kinto.js) — [live demo](https://kinto.github.io/kinto.js/) `offline`
 * [Kinto + Leaflet](https://github.com/leplatrem/kinto-demo-leaflet) — [live demo](https://leplatrem.github.io/kinto-demo-leaflet/) `vanilla js`
@@ -8,12 +8,12 @@
 * [Kinto file attachments](https://github.com/Kinto/kinto-attachment/) — [live demo](https://kinto.github.io/kinto-attachment) `kinto-attachment` `plugin`
 * [A scoreboard for a flappy-bird clone](https://github.com/leplatrem/kinto-demo-gamescores) — [live demo](https://leplatrem.github.io/kinto-demo-gamescores/) `kinto-http.js`
 
-Tutorials
+## Tutorials
 
 * [Kinto.js + Webcrypto](http://www.servicedenuages.fr/en/kinto-encryption-example) - [repo](https://github.com/michielbdejong/kinto-encryption-example)
 * [Kinto.js + React](https://github.com/Kinto/kinto-react-boilerplate/) — [live demo](https://kinto.github.io/kinto-react-boilerplate/)
 
-Applications
+## Applications
 
 * [Kinto Admin](https://github.com/Kinto/kinto-admin). A Web UI to administrate Kinto records `kinto-http.js` `react` `redux`.
 * [Routina](https://github.com/leplatrem/Routina/). Periodical tasks, rescheduled when checked (works offline) `kinto.js`.
@@ -23,7 +23,7 @@ Applications
 * [Poll to track satisfaction over time](https://github.com/leplatrem/happiness) — [live demo](https://leplatrem.github.io/happiness/)
 * [https://processeer.io](https://processeer.io)
 
-Proofs of concept
+## Proofs of Concept
 
 * [A browser extension to configure the location of your kinto instance](https://github.com/Kinto/kinto-webextension)
 * [Kinto+Kept](https://github.com/spiral-project/kinto-kept) — [live demo](https://spiral-project.github.io/kinto-kept/) `kinto.js` `redux`
@@ -40,7 +40,7 @@ Proofs of concept
 * [https://github.com/chartjes/kinto-loadtests](https://github.com/chartjes/kinto-loadtests)
 * [https://github.com/mozilla-services/l10n2kinto](https://github.com/mozilla-services/l10n2kinto)
 
-## Random ideas
+## Random Ideas
 
 * Gifts wishlist, where you can reserve ideas to avoid duplicate presents
 * [I really hate money](https://github.com/almet/ireallyhatemoney)
