@@ -1,5 +1,3 @@
-# Kinto CLI
-
 Write a tool to navigate in a kinto server without having to craft the HTTP request.
 
 Basically a CLI tool on top of kinto-http.
