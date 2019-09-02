@@ -17,7 +17,6 @@
 
 * [Kinto Admin](https://github.com/Kinto/kinto-admin). A Web UI to administrate Kinto records `kinto-http.js` `react` `redux`.
 * [Routina](https://github.com/leplatrem/Routina/). Periodical tasks, rescheduled when checked (works offline) `kinto.js`.
-* [Fourmilieres](https://www.fourmilieres.net) — Google Forms alternative
 * [Localized photo map](https://github.com/almet/kinto-geophotos/) — [live demo](http://almet.github.io/kinto-geophotos/)
 * [Kinto Telegram Wall](https://github.com/leplatrem/kinto-telegram-wall). Publish media content on a Web page via a Telegram bot `kinto.py`  ([used at Mozlando](http://mozlando.notmyidea.org/))
 * [Poll to track satisfaction over time](https://github.com/leplatrem/happiness) — [live demo](https://leplatrem.github.io/happiness/)
