@@ -37,7 +37,7 @@
 
 * [https://github.com/mozilla-services/ailoads-kinto](https://github.com/mozilla-services/ailoads-kinto)
 * [https://github.com/chartjes/kinto-loadtests](https://github.com/chartjes/kinto-loadtests)
-* [https://github.com/mozilla-services/l10n2kinto](https://github.com/mozilla-services/l10n2kinto)
+* [https://github.com/mozilla-services/l10n2kinto](https://github.com/mozilla-services/l10n2kinto) (Archived, see: https://github.com/Kinto/kinto-loadtests)
 
 ## Random Ideas
 
